@@ -1,0 +1,846 @@
+BROKEN_HEART|HINGLISH|Mahal Originals|Dil toota toh pata chala ki dard ki koi awaaz nahi hoti,\nBas neend chhoot jaati hai aur raatein lambi ho jaati hain.
+BROKEN_HEART|HINGLISH|Dk Kalam|Jisne waada kiya tha har dard baatne ka,\nWahi sabse gehra zakhm dekar chala gaya.
+BROKEN_HEART|HI|महल ओरिजिनल|दिल के ज़ख़्मों को हम छुपाकर मुस्कुराते रहे,\nऔर लोग समझते रहे हमें कोई ग़म ही नहीं।
+BROKEN_HEART|HINGLISH|Mahal Originals|Umeedon ke sheeshe jab toot kar bikhar jaate hain,\nTab insaan kisi par dobara bharosa nahi kar paata.
+BROKEN_HEART|HINGLISH|Dk Kalam|Har baar teri galti maaf kar di humne,\nShayad isiliye humari qadar karna tu bhool gaya.
+BROKEN_HEART|HI|डीके क़लम|बहुत भरोसा था हमें अपनी मोहब्बत पर,\nमगर एक ही पल में सारा यक़ीन राख हो गया।
+BROKEN_HEART|HINGLISH|Mahal Originals|Dil mein dard tha phir bhi mehfil mein muskuraye,\nKya karte, har kisi ko apna toota hua dil nahi dikhaya jaata.
+BROKEN_HEART|HINGLISH|Mahal Originals|Woh jo kehte the hum kabhi nahi badlenge,\nAaj unka lehja bhi ajnabiyon jaisa lagta hai.
+BROKEN_HEART|HI|महल ओरिजिनल|जिनके लिए हम सारी दुनिया से लड़ बैठे,\nउन्हीं ने हमें भीड़ में अकेला छोड़ दिया।
+BROKEN_HEART|HINGLISH|Dk Kalam|Toot kar bikhar jaana khel nahi tha mera,\nPar teri berukhi ne sab kuch tod diya.
+BROKEN_HEART|HINGLISH|Mahal Originals|Humne har shaam tera intezaar kiya darwaaze par,\nAur tu kisi aur ki mehfil mein khush raha.
+BROKEN_HEART|HI|डीके क़लम|आँसुओं को पीकर जीने का हुनर सीख लिया,\nक्योंकि रोने से कोई लौटकर नहीं आता।
+BROKEN_HEART|HINGLISH|Mahal Originals|Khamoshi se toot gaya woh rishta,\nJise humne umr bhar nibhaane ki kasam khaayi thi.
+BROKEN_HEART|HINGLISH|Mahal Originals|Dard itna badh gaya tha seene mein,\nKi ab aankhon se aansoo bhi sookh chuke hain.
+BROKEN_HEART|HI|महल ओरिजिनल|कभी जो मेरी ख़ामोशी पढ़ लिया करते थे,\nआज मेरी चीखें भी उन्हें सुनाई नहीं देतीं।
+BROKEN_HEART|HINGLISH|Dk Kalam|Dil ka makaan veeraan sa ho gaya hai,\nJabse tune ismein rehna chhod diya.
+BROKEN_HEART|HINGLISH|Mahal Originals|Mohabbat mein sabse zyada dard tab hota hai,\nJab galti kisi ki na ho aur phir bhi sab khatam ho jaaye.
+BROKEN_HEART|HI|डीके क़लम|टूट गए हम इस क़दर तेरी बेरुख़ी से,\nअब ख़ुद को भी पहचानने में वक़्त लगता है।
+BROKEN_HEART|HINGLISH|Mahal Originals|Aankhein aaj bhi nam ho jaati hain tera naam sunkar,\nKitni ajeeb hoti hai yeh adhoori mohabbat.
+BROKEN_HEART|HINGLISH|Mahal Originals|Tune chhod kar jaana sahi samjha,\nHumne teri khushi ke liye khamosh rehna sahi samjha.
+BROKEN_HEART|HI|महल ओरिजिनल|सपने जो देखे थे तेरे साथ मिलकर,\nवो सब पल भर में धुआँ बनकर उड़ गए।
+BROKEN_HEART|HINGLISH|Dk Kalam|Kisi ke chale jaane se zindagi rukti nahi,\nBas pehle jaisi hansi dobara nahi aati.
+BROKEN_HEART|HINGLISH|Mahal Originals|Dil lagana humari sabse badi bhool thi,\nAb toh sirf yaadein hain aur bechain raatein.
+BROKEN_HEART|HI|डीके क़लम|तेरी यादों ने आज भी दिल में डेरा जमा रखा है,\nहालाँकि तुझे हमसे कोई वास्ता ही नहीं रहा।
+BROKEN_HEART|HINGLISH|Mahal Originals|Tera naam aaj bhi dhadkan mein gunjta hai,\nChahe humne tujhe bhulane ki laakh koshish ki.
+BROKEN_HEART|HINGLISH|Mahal Originals|Humne teri har chhoti baat ko dil se lagaya,\nAur tune humare poore wajood ko nazarandaaz kiya.
+BROKEN_HEART|HI|महल ओरिजिनल|दर्द को अब मैंने अपनी आदत बना लिया,\nक्योंकि ख़ुशियों ने मुझसे मुँह मोड़ लिया।
+BROKEN_HEART|HINGLISH|Dk Kalam|Kaash ek baar palat kar dekh liya hota,\nToote hue insaan ki aankhon mein kitna samundar tha.
+BROKEN_HEART|HINGLISH|Mahal Originals|Har subah sochta hoon ab tujhe bhool jaaunga,\nPar shaam hote hi teri yaad phir jeet jaati hai.
+BROKEN_HEART|HI|डीके क़लम|जिस दिल ने सिर्फ़ तुझे ही चाहा था,\nउसी दिल को तूने सबसे ज़्यादा रुलाया।
+BROKEN_HEART|HINGLISH|Mahal Originals|Na shikwa raha tujhse, na ab koi gila hai,\nBas toot kar bikhre hain, yehi dil ka silsila hai.
+BROKEN_HEART|HINGLISH|Mahal Originals|Jinko sabse zyada apna maana tha,\nWahi log sabse zyada paraaya kar gaye.
+BROKEN_HEART|HI|महल ओरिजिनल|टूटे दिल की मरम्मत कहीं नहीं होती,\nबस वक़्त धूल डालकर दर्द छुपा देता है।
+BROKEN_HEART|HINGLISH|Dk Kalam|Bheegti rahi raat bhar meri chaadar aansuon se,\nAur duniya kehti rahi hum gehri neend mein hain.
+BROKEN_HEART|HINGLISH|Mahal Originals|Ek waqt tha jab tu meri pehli dua tha,\nAaj bas ek purani yaad bankar reh gaya.
+BROKEN_HEART|HI|डीके क़लम|बहुत सस्ते में बिक गए हमारे जज़्बात,\nक्योंकि हमने उन पर हद से ज़्यादा ऐतबार किया।
+BROKEN_HEART|HINGLISH|Mahal Originals|Kisi ki khamoshi ne itna tod diya humein,\nKi ab shor mein bhi sirf sunsaan lagta hai.
+BROKEN_HEART|HINGLISH|Mahal Originals|Aaj bhi jab koi tere jaisa hansta hai,\nDil ek pal ke liye ruk sa jaata hai.
+BROKEN_HEART|HI|महल ओरिजिनल|हमने तो सिर्फ़ सच्ची मोहब्बत माँगी थी,\nमगर बदले में हमें उम्र भर का ग़म मिला।
+BROKEN_HEART|HINGLISH|Dk Kalam|Tujhse bichhad kar khud se hi khafa hoon main,\nNa jaane kyun itna besahaara hoon main.
+BROKEN_HEART|HINGLISH|Mahal Originals|Kitni baar lafzon ko roote hue chhupaaya,\nTeri ek khushi ke liye khud ko mitaaya.
+BROKEN_HEART|HI|डीके क़लम|तेरा बदल जाना मुझे हैरान कर गया,\nजैसे कोई अपना ही अनजान बन गया।
+BROKEN_HEART|HINGLISH|Mahal Originals|Sazaa mili humein itni si khata par,\nKi humne unhein had se zyada chaah liya tha.
+BROKEN_HEART|HINGLISH|Mahal Originals|Ab dard bhi apna sa lagne laga hai,\nKhushiyon se toh ab rishta hi toot gaya.
+BROKEN_HEART|HI|महल ओरिजिनल|जो कभी हमारी दुनिया हुआ करते थे,\nआज उन्हीं के लिए हम एक अफ़साना हो गए।
+BROKEN_HEART|HINGLISH|Dk Kalam|Teri baaton ki meethaas ne zakhm itne gehre diye,\nKi ab koi meetha bol bhi chubhta hai.
+BROKEN_HEART|HINGLISH|Mahal Originals|Har toote khwaab mein ek kissa dafan hai,\nJise humne kabhi kisi ko sunaya nahi.
+BROKEN_HEART|HI|डीके क़लम|दिल का दर्द शब्दों में बयान नहीं होता,\nये सिर्फ़ ख़ामोश आँखों में नज़र आता है।
+BROKEN_HEART|HINGLISH|Mahal Originals|Woh haath chhuda kar jab door gaye,\nSaara jahaan ek pal mein khaali ho gaya.
+BROKEN_HEART|HINGLISH|Mahal Originals|Chot lagi thi dil par aisi ki awaaz tak na aayi,\nBas saansein chal rahi thi aur zindagi ruk gayi.
+BROKEN_HEART|HI|महल ओरिजिनल|जिनके बिना एक पल भी अधूरा लगता था,\nउन्हीं के बिना अब सालों गुज़ारने पड़ रहे हैं।
+BROKEN_HEART|HINGLISH|Dk Kalam|Humare aansuon ki keemat woh kya jaane,\nJinhone muskurane ki wajah hi cheen li.
+BROKEN_HEART|HINGLISH|Mahal Originals|Koi laut kar nahi aata jaane ke baad,\nBas kuch yaadein zindagi bhar saath rehti hain.
+BROKEN_HEART|HI|डीके क़लम|टूट कर भी हमने दुआ में तुझे ही माँगा,\nशायद मेरी वफ़ा आज भी मुझसे बड़ी है।
+BROKEN_HEART|HINGLISH|Mahal Originals|Aaj bhi teri jagah koi nahi le saka,\nChahe dil ke darwaaze par kitne hi dastak hue.
+BROKEN_HEART|HINGLISH|Mahal Originals|Mujhe rula kar agar tujhe sukoon milta hai,\nToh le aaj main phir se khamosh ho jaata hoon.
+BROKEN_HEART|HI|महल ओरिजिनल|अब दिल भी थक चुका है उम्मीदें लगाते लगाते,\nशायद किस्मत में सिर्फ़ तन्हा सफ़र लिखा है।
+BROKEN_HEART|HINGLISH|Dk Kalam|Bharosa toot jaaye toh maafi bhi kaam nahi aati,\nToote kaanch ko jodne se daraar nahi jaati.
+BROKEN_HEART|HINGLISH|Mahal Originals|Tera naam likh kar mita dena aadat ho gayi,\nPar dil se teri yaad kabhi miti nahi.
+BROKEN_HEART|HI|डीके क़लम|अजीब हाल है मेरे टूटे हुए दिल का,\nन तुझे भूल पाता है, न किसी और को अपनाता है।
+BROKEN_HEART|HINGLISH|Mahal Originals|Pyaar agar sacha ho toh dard bhi bemisaal hota hai,\nChhodne wale bhool jaate hain, chahne wala barbaad hota hai.
+BROKEN_HEART|HINGLISH|Mahal Originals|Woh meri kamzori ban gaye the is qadar,\nKi unki khamoshi ne meri duniya ujaad di.
+BROKEN_HEART|HI|महल ओरिजिनल|कहते थे कभी साथ नहीं छोड़ेंगे,\nऔर पहला तूफ़ान आते ही किनारा कर लिया।
+BROKEN_HEART|HINGLISH|Dk Kalam|Dard ko sehte sehte hum pathar se ho gaye,\nAb chot bhi lagti hai toh mehsoos nahi hota.
+BROKEN_HEART|HINGLISH|Mahal Originals|Ek baar phir se jeena chahta tha tere saath,\nMagar taqdeer ne kahani adhoori chhod di.
+BROKEN_HEART|HI|डीके क़लम|दिल में छुपाकर रखे हैं हज़ारों राज़,\nक्योंकि सुनने वाला अब कोई अपना नहीं रहा।
+BROKEN_HEART|HINGLISH|Mahal Originals|Galti sirf itni thi ki tujhse mohabbat ki,\nAur saza yeh mili ki khud ko hi kho diya.
+BROKEN_HEART|HINGLISH|Mahal Originals|Bichhadne wale ne peeche mud kar na dekha,\nAur hum aakhiri saans tak uska raasta takte rahe.
+BROKEN_HEART|HI|महल ओरिजिनल|मेरी ख़ामोशी में तेरी ही बेरुख़ी का शोर है,\nदिल आज भी टूटा है और मौसम बड़ा कमज़ोर है।
+BROKEN_HEART|HINGLISH|Dk Kalam|Har roz tootte hain aur har roz muskurate hain,\nHum aashiq bhi kamaal ka hunar dikhate hain.
+BROKEN_HEART|HINGLISH|Mahal Originals|Teri judai ne mujhe likhna sikha diya,\nHar zakhm ne ek nayi shayari bana diya.
+BROKEN_HEART|HI|डीके क़लम|बहुत कोशिश की तुझे अपने ज़हन से निकालने की,\nमगर हर साँस ने तेरा ही नाम दोहराया।
+BROKEN_HEART|HINGLISH|Mahal Originals|Kisi ne pucha dard kya hota hai,\nHumne muskura kar kaha — kisi ko khokar bhi use chahna.
+BROKEN_HEART|HINGLISH|Mahal Originals|Aaj tera message nahi aaya toh samajh aaya,\nKi rishte ab sirf meri taraf se zinda the.
+BROKEN_HEART|HI|महल ओरिजिनल|वो जो हर बात पर मेरा हाल पूछते थे,\nआज मेरी ख़ामोशी से भी अंजान हैं।
+BROKEN_HEART|HINGLISH|Dk Kalam|Toote dil ke saath jeena mushkil nahi,\nMushkil toh tab hai jab yaadein sone na dein.
+BROKEN_HEART|HINGLISH|Mahal Originals|Humne unki gali mein aana chhod diya,\nPar dil aaj bhi wahi mod par khada hai.
+BROKEN_HEART|HI|डीके क़लम|रिश्ते काँच की तरह नाज़ुक होते हैं,\nएक ग़लती से चटककर हमेशा के लिए टूट जाते हैं।
+BROKEN_HEART|HINGLISH|Mahal Originals|Khush rehna seekh liya tha unke jaane ke baad,\nPar ek puraana gaana sab kuch taaza kar gaya.
+BROKEN_HEART|HINGLISH|Mahal Originals|Dil mein samundar tha aansuon ka,\nMagar chehre par hamesha sabr rakha.
+BROKEN_HEART|HI|महल ओरिजिनल|जो लोग दिल से उतर जाते हैं,\nउनके लिए अब दुआएँ भी अधूरी लगती हैं।
+BROKEN_HEART|HINGLISH|Dk Kalam|Tera zikr chheda kisi ne mehfil mein aaj,\nAur meri chup ne poori kahani bata di.
+BROKEN_HEART|HINGLISH|Mahal Originals|Zakhm gehre hain magar dawa nahi maangte,\nJo chhod gaye hain unse wafa nahi maangte.
+BROKEN_HEART|HI|डीके क़लम|रातें अब लंबी और नींदें बहुत छोटी हो गई हैं,\nजब से मेरी मोहब्बत मुझसे दूर हो गई है।
+BROKEN_HEART|HINGLISH|Mahal Originals|Bharosa todne walon ko saza kya milegi,\nWaqt sabko uski jagah dikha hi deta hai.
+BROKEN_HEART|HINGLISH|Mahal Originals|Humne chup chaap haar maan li is khel mein,\nKyunki saamne wala jeetne ke liye dil tod raha tha.
+BROKEN_HEART|HI|महल ओरिजिनल|कुछ कहानियाँ अधूरी ही अच्छी लगती हैं,\nक्योंकि पूरी हों तो और भी दर्द देती हैं।
+BROKEN_HEART|HINGLISH|Dk Kalam|Dil ke tukde utha kar bhi dua di unko,\nBas isliye kyunki humne mohabbat sachi ki thi.
+BROKEN_HEART|HINGLISH|Mahal Originals|Teri ek nazar ke liye tarasta raha yeh dil,\nAur tune kisi aur ko apna jahaan bana liya.
+BROKEN_HEART|HI|डीके क़लम|अश्क़ बहाने से अगर दर्द कम हो जाता,\nतो आज मेरी आँखों में कोई सपना न बचता।
+ROYAL|HINGLISH|Shahi Kalam|Humara naam sunte hi mehfil mein khamoshi chhaa jaati hai,\nKyunki humari shaan har kisi ke bas ki baat nahi.
+ROYAL|HINGLISH|Dk Kalam|Badshahi libaas se nahi, bhari sabha mein tehzeeb se dikhti hai,\nAur hum dono mein laajawaab hain.
+ROYAL|HI|शाही क़लम|नवाबी अंदाज़ हमारा ख़ानदानी है,\nहम वक़्त के नहीं, उसूलों के पाबंद हैं।
+ROYAL|HINGLISH|Shahi Kalam|Hum woh shehzaade hain jo apna rasta khud banate hain,\nBheed ke peeche chalna humari fitrat nahi.
+ROYAL|HINGLISH|Shahi Kalam|Raaj karna sabke naseeb mein nahi hota,\nIske liye dil mein samundar aur iraadon mein lohe jaisi taakat chahiye.
+ROYAL|HI|डीके क़लम|ताज तो सब पहन लेते हैं शौक़ से,\nमगर रियासत सँभालने का हुनर सिर्फ़ हम रखते हैं।
+ROYAL|HINGLISH|Dk Kalam|Humari shohrat ke charche door door tak hain,\nKyunki hum baaton se zyada kaam par bharosa rakhte hain.
+ROYAL|HINGLISH|Shahi Kalam|Shaan se jeete hain aur shaan se hi baat karte hain,\nJhukna humne sirf apnon ke sammaan mein seekha hai.
+ROYAL|HI|शाही क़लम|शाही लहज़ा और साफ़ दिल हमारी पहचान है,\nइसीलिए हर महफ़िल में हमारी अलग शान है।
+ROYAL|HINGLISH|Shahi Kalam|Humari soch itni oonchi hai ki har kisi ki nazar wahan tak nahi jaati,\nTabhi toh log humein nawab kehte hain.
+ROYAL|HINGLISH|Dk Kalam|Apne daur ke baadshah hum khud hain,\nKisi ki meherbani ka mohtaaj hona hum nahi jaante.
+ROYAL|HI|डीके क़लम|दबदबा हमारा वक़्त का मोहताज नहीं,\nनाम से ही लोगों के मिज़ाज बदल जाते हैं।
+ROYAL|HINGLISH|Shahi Kalam|Mehfil mein humara aana hi kaafi hota hai,\nMahoul apne aap royal ban jaata hai.
+ROYAL|HINGLISH|Shahi Kalam|Hum woh shahi qalam hain jo apni kismat khud likhte hain,\nDoosron ki kahani mein kirdaar banna humari aadat nahi.
+ROYAL|HI|शाही क़लम|ख़ामोश ज़रूर हैं मगर कमज़ोर हरगिज़ नहीं,\nशेर की ख़ामोशी भी जंगल पर राज करती है।
+ROYAL|HINGLISH|Dk Kalam|Apni izzat aur apna takht hum khud bachate hain,\nKisi aur ke sahare khade rehna humari shaan ke khilaaf hai.
+ROYAL|HINGLISH|Shahi Kalam|Jis darbaar mein hum qadam rakhte hain,\nWahan har nazar humari taraf uth jaati hai.
+ROYAL|HI|डीके क़लम|दौलत तो आती जाती रहती है,\nमगर शाही मिज़ाज और किरदार हमेशा ज़िंदा रहते हैं।
+ROYAL|HINGLISH|Shahi Kalam|Humari dosti bhi ek tohfa hoti hai aur naaraazgi bhi ek sabak,\nDono ko shahi andaaz mein nibhaya jaata hai.
+ROYAL|HINGLISH|Shahi Kalam|Sultaan banne ke liye sirf sena nahi, bharosa jeetna padta hai,\nAur dil jeetna humari sabse badi taakat hai.
+ROYAL|HI|शाही क़लम|अंदाज़ ऐसा रखो कि दुनिया सलाम करे,\nऔर नाम ऐसा बनाओ कि इतिहास याद रखे।
+ROYAL|HINGLISH|Dk Kalam|Royal soch walon ka koi muqaabla nahi hota,\nWoh haar kar bhi jeetne ka hunar rakhte hain.
+ROYAL|HINGLISH|Shahi Kalam|Khandaan ki izzat aur apna waada, dono jaan se pyaare hain,\nYehi asli nawabi ki pehchaan hai.
+ROYAL|HI|डीके क़लम|हम महफ़िल में शोर नहीं मचाते,\nहमारी मौजूदगी ही सबसे बड़ा ऐलान है।
+ROYAL|HINGLISH|Shahi Kalam|Humare kadam hamesha unche raaston par chalte hain,\nChhoti baaton mein ulajhna humari fitrat nahi.
+ROYAL|HINGLISH|Shahi Kalam|Badshah woh nahi jo doosron ko jhuka de,\nBadshah woh hai jo bina kuch kahe sabka dil jeet le.
+ROYAL|HI|शाही क़लम|ज़ुबान की मीठास और इरादों की सख़्ती,\nयही है असली शाही अंदाज़ की पहचान।
+ROYAL|HINGLISH|Dk Kalam|Hum woh aaina hain jahan sach hi dikhta hai,\nChahe kisi ko accha lage ya bura.
+ROYAL|HINGLISH|Shahi Kalam|Apni saltanat khud banai hai humne mehnat ke paseene se,\nTabhi toh is taaj mein itni chamak hai.
+ROYAL|HI|डीके क़लम|नवाबी शौक़ रखते हैं मगर दिल फ़क़ीरों सा साफ़ है,\nइसीलिए हमारी दुआएँ सीधे आसमान तक जाती हैं।
+ROYAL|HINGLISH|Shahi Kalam|Chahe jitne bhi toofan aayein, humara waqar nahi hilta,\nShahi darakht apni jaden gehri rakhte hain.
+ROYAL|HINGLISH|Shahi Kalam|Badi baat yeh nahi ki log humein jaante hain,\nBadi baat yeh hai ki log humari izzat karte hain.
+ROYAL|HI|शाही क़लम|हम वक़्त से आगे चलते हैं जनाब,\nइसीलिए ज़माना हमारे नक़्शे-क़दम पर चलता है।
+ROYAL|HINGLISH|Dk Kalam|Humari pehchaan banane mein saalon lage hain,\nIsliye ise sasti cheezon ke liye nahi khote.
+ROYAL|HINGLISH|Shahi Kalam|Jahan logon ki himmat khatam hoti hai,\nWahan se shahi jazbe ka aagaaz hota hai.
+ROYAL|HI|डीके क़लम|हमारी पहचान सिर्फ़ हमारे नाम से नहीं,\nहमारे दमदार किरदार और वफ़ा से भी है।
+ROYAL|HINGLISH|Shahi Kalam|Rajwada dil ho toh chhote ghar mein bhi mahal jaisi shaanti hoti hai,\nYeh shaan paise se nahi aati.
+ROYAL|HINGLISH|Shahi Kalam|Jab hum bolte hain toh lafz nahi, tajurba bolta hai,\nIsliye mehfil hamesha dhyan se sunti hai.
+ROYAL|HI|शाही क़लम|अपनी हदों में रहकर भी हम बादशाह कहलाते हैं,\nक्योंकि हमारा व्यवहार ही हमारा ताज है।
+ROYAL|HINGLISH|Dk Kalam|Taaj sone ka ho ya lohe ka, farq nahi padta,\nUske peeche sar mein himmat honi chahiye.
+ROYAL|HINGLISH|Shahi Kalam|Hum har rishte ko heere ki tarah sambhaal kar rakhte hain,\nMagar nakli chamak ko turant pehchaan lete hain.
+ROYAL|HI|डीके क़लम|महल की दीवारों से ज़्यादा मज़बूत हमारा हौसला है,\nजो हर आंधी में अडिग खड़ा रहता है।
+ROYAL|HINGLISH|Shahi Kalam|Apni manzil ki raah khud chunte hain hum,\nTaqdeer ke bharose baithna humara tareeka nahi.
+ROYAL|HINGLISH|Shahi Kalam|Shaan aur shohrat tabhi khoobsurat lagti hai,\nJab insaan ke andar vinamrata bachi rahe.
+ROYAL|HI|शाही क़लम|ज़माना चाहे जो कहे, हम अपने उसूलों से नहीं हटते,\nयही तो है हमारी शाही पहचान।
+ROYAL|HINGLISH|Dk Kalam|Humse dosti nibhaoge toh duniya badal denge,\nAur dushmani karoge toh itihaas.
+ROYAL|HINGLISH|Shahi Kalam|Sitaron se aage bhi humari manzil hoti hai,\nKyunki shahi khwaab kabhi chhote nahi hote.
+ROYAL|HI|डीके क़लम|हम ख़ुद की दुनिया के मालिक हैं,\nकिसी के फ़ैसले से हमारा क़द नहीं घटता।
+ROYAL|HINGLISH|Shahi Kalam|Sabka dil jeetna humari ada hai,\nAur apni shaan bachana humari zid.
+ROYAL|HINGLISH|Shahi Kalam|Nawabon ki mehfil mein lafzon ka wazan dekha jaata hai,\nShor machane walon ki koi jagah nahi hoti.
+ROYAL|HI|शाही क़लम|हमारी सोच का दायरा आसमान जितना बड़ा है,\nछोटी दीवारें हमें रोक नहीं सकतीं।
+ROYAL|HINGLISH|Dk Kalam|Royal zindagi woh nahi jo dikhayi jaaye,\nRoyal zindagi woh hai jo khamoshi se mehsoos ho.
+ROYAL|HINGLISH|Shahi Kalam|Mehnat ki talwaar aur sabr ki dhaal rakhte hain,\nIsliye har jung mein hum hi jeet te hain.
+ROYAL|HI|डीके क़लम|हमारी ख़ुद्दारी ही हमारी सबसे बड़ी दौलत है,\nइसे हम किसी क़ीमत पर नहीं बेचते।
+ROYAL|HINGLISH|Shahi Kalam|Jis shaan ke saath hum aate hain,\nUss shaan ki chhaap saalon tak reh jaati hai.
+ROYAL|HINGLISH|Shahi Kalam|Humare paas sirf khwaab nahi, unhein poora karne ka jigra bhi hai,\nYehi humein bheed se alag banata hai.
+ROYAL|HI|शाही क़लम|शहंशाह बनने के लिए दिल बड़ा होना चाहिए,\nबाक़ी तो वक़्त ख़ुद रास्ता बना देता है।
+ROYAL|HINGLISH|Dk Kalam|Apne shabdon ki keemat jaante hain hum,\nIsliye faaltu behas mein nahi padte.
+ROYAL|HINGLISH|Shahi Kalam|Royal mizaaj ka sabse bada niyam hai,\nNa kisi ko neecha dikhana, na khud jhukna.
+ROYAL|HI|डीके क़लम|हम उस नस्ल के हैं जो वफ़ा में जान भी दे दे,\nऔर बेवफ़ाई में पीछे मुड़कर भी न देखे।
+ROYAL|HINGLISH|Shahi Kalam|Takht ho ya zameen, humara andaaz wahi rehta hai,\nKyunki shahi khoon nahi, shahi sanskaar bolte hain.
+ROYAL|HINGLISH|Shahi Kalam|Humne apni pehchaan khud garhi hai patharon ko tarash kar,\nKisi ke diye naam par raaj nahi kiya.
+ROYAL|HI|शाही क़लम|जो हमें हल्के में लेते हैं,\nअक्सर वही हमारा नाम सबसे ज़्यादा दोहराते हैं।
+ROYAL|HINGLISH|Dk Kalam|Chaandni raat mein bhi humara tez alag chamakta hai,\nShahi log kabhi bheed mein gum nahi hote.
+ROYAL|HINGLISH|Shahi Kalam|Apni muskurahat se dushman ko bhi sochne par majboor kar dete hain,\nYehi humari asli taakat hai.
+ROYAL|HI|डीके क़लम|इरादे नेक हों तो हर दरबार झुक जाता है,\nयही शाही इतिहास की सबसे बड़ी सीख है।
+ROYAL|HINGLISH|Shahi Kalam|Humara vaada patthar ki lakeer hota hai,\nEk baar keh diya toh phir piche nahi hat te.
+ROYAL|HINGLISH|Shahi Kalam|Chhoti jeet par naachna humari aadat nahi,\nHumari nazar hamesha badi saltanat par hoti hai.
+ROYAL|HI|शाही क़लम|गुरूर नहीं, बस ख़ुद के किरदार पर भरोसा है,\nइसलिए हर मैदान में सिर ऊँचा रहता है।
+ROYAL|HINGLISH|Dk Kalam|Naam bada karne ke liye shor nahi, lagan chahiye,\nHumne dono ka sahara le kar dikhaya hai.
+ROYAL|HINGLISH|Shahi Kalam|Jiske saath hum khade ho jaayein, woh akela nahi rehta,\nYehi humare saath ki sabse badi shaan hai.
+ROYAL|HI|डीके क़लम|दिलों पर राज करना हमारा पुराना शौक़ है,\nज़मीनें तो वक़्त के साथ बदलती रहती हैं।
+ROYAL|HINGLISH|Shahi Kalam|Har nazar mein izzat paana aasaan nahi hota,\nIske liye apna kirdaar sone jaisa khara rakhna padta hai.
+ROYAL|HINGLISH|Shahi Kalam|Shahi libaas mein bhi sadgi rakhte hain hum,\nAsli ameer wahi hai jismein ghamaand na ho.
+ROYAL|HI|शाही क़लम|हमारी बात में दम और इरादों में ताक़त होती है,\nइसीलिए हर कोई हमारी मिसाल देता है।
+ROYAL|HINGLISH|Dk Kalam|Hum woh chiraag hain jo andhiyon mein aur tez jalte hain,\nBujhana humein kisi ke bas mein nahi.
+ROYAL|HINGLISH|Shahi Kalam|Duniya ke liye hum ek raaz hain,\nJo samajh gaya woh karib, jo na samjha woh door.
+ROYAL|HI|डीके क़लम|शाही सफ़र अकेला ज़रूर होता है,\nमगर उसकी मंज़िल सबसे ज़्यादा शानदार होती है।
+ROYAL|HINGLISH|Shahi Kalam|Humari khamoshi mein bhi itna wazan hai,\nKi log bolne se pehle sau baar sochte hain.
+ROYAL|HINGLISH|Shahi Kalam|Jab hum mehfil se uth jaate hain,\nTab log asli shaan ka matlab samajhte hain.
+ROYAL|HI|शाही क़लम|जिसका दामन साफ़ हो और नीयत सच्ची हो,\nउसका ताज कभी कोई नहीं छीन सकता।
+ROYAL|HINGLISH|Dk Kalam|Apne haq ke liye hum hamesha khade rehte hain,\nAur doosron ke haq ki izzat karte hain.
+ROYAL|HINGLISH|Shahi Kalam|Humare daur ki misaalein aane wali naslein dengi,\nHum sirf aaj ke liye nahi jeete.
+ROYAL|HI|डीके क़लम|ताक़त का असली इम्तिहान तब होता है,\nजब आपके पास बदला लेने का मौक़ा हो और आप माफ़ कर दें।
+ATTITUDE|HINGLISH|Dk Kalam|Jinko humare style se jalan hoti hai,\nUnse guzarish hai apna chashma badal lein.
+ATTITUDE|HINGLISH|Mahal Originals|Hum woh nahi jo waqt ke saath darr jaayein,\nHum woh hain jo waqt ko apna deewana bana dein.
+ATTITUDE|HI|डीके क़लम|हमारा अंदाज़ ही हमारी सबसे बड़ी पहचान है,\nबाक़ी तो बस दुनिया नक़ल करती है।
+ATTITUDE|HINGLISH|Dk Kalam|Baatein badi nahi, humare iraade bade hain,\nIsiliye log aksar humse jalte rehte hain.
+ATTITUDE|HINGLISH|Mahal Originals|Na kisi ka dar hai, na kisi ki chahat,\nApni marzi ke maalik hain hum bina kisi shart.
+ATTITUDE|HI|महल ओरिजिनल|जो हमें पसंद नहीं करते,\nउन्हें भी हमारे स्टेटस देखने की आदत है।
+ATTITUDE|HINGLISH|Dk Kalam|Mujhe girane ki koshish mat karna,\nKyunki gir kar uthne ki aadat meri sabse purani hai.
+ATTITUDE|HINGLISH|Mahal Originals|Humari burai wahi karte hain jo barabari nahi kar sakte,\nUnki jali hui soch hi humari jeet hai.
+ATTITUDE|HI|डीके क़लम|शेर अकेला ही अच्छा लगता है,\nभीड़ में तो सिर्फ़ भेड़ें चलती हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Jitna tum soch sakte ho, usse kahin aage meri udaan hai,\nRukna maine kabhi seekha hi nahi.
+ATTITUDE|HINGLISH|Mahal Originals|Agar mere jaisa banna hai toh pehle jigra bada karo,\nSirf kapde pehenne se shaan nahi aati.
+ATTITUDE|HI|महल ओरिजिनल|हमारी ख़ामोशी का मतलब ये नहीं कि हम डर गए,\nये बस तूफ़ान आने से पहले की शांति है।
+ATTITUDE|HINGLISH|Dk Kalam|Main sabke liye accha hoon par bewakoofon ke liye nahi,\nHar kisi ko usi ki bhasha mein jawab milta hai.
+ATTITUDE|HINGLISH|Mahal Originals|Chehra shaant aur dimaag tez rakhta hoon,\nYehi mere har jeet ka asli raaz hai.
+ATTITUDE|HI|डीके क़लम|इतना दमदार किरदार बनाओ,\nकि दुश्मन भी पीठ पीछे तारीफ़ करे।
+ATTITUDE|HINGLISH|Dk Kalam|Mera attitude meri luxury nahi, meri zaroorat hai,\nTaaki har koi apni hadd mein rahe.
+ATTITUDE|HINGLISH|Mahal Originals|Log badal jaate hain mausam ki tarah,\nHum toh aag hain jo har haal mein jalte rehte hain.
+ATTITUDE|HI|महल ओरिजिनल|जिस दिन हम बोल पड़े,\nउस दिन कई लोगों की बोलती बंद हो जाएगी।
+ATTITUDE|HINGLISH|Dk Kalam|Sun bhai, main hawa mein baat nahi karta,\nMera kaam khud meri pehchaan banata hai.
+ATTITUDE|HINGLISH|Mahal Originals|Meri pehchaan mitaane wale khud mit gaye,\nHum toh aaj bhi wahin sar utha kar khade hain.
+ATTITUDE|HI|डीके क़लम|अपनी औक़ात में रहना सीखो,\nक्योंकि हम प्यार भी खुलकर करते हैं और हिसाब भी पूरा रखते हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Jiske paas apni soch hoti hai,\nUse kisi ki bheed ka sahara nahi chahiye.
+ATTITUDE|HINGLISH|Mahal Originals|Mera naam hi kaafi hai jalne walon ki neend udaane ke liye,\nKaam dekhoge toh hosh udd jaayenge.
+ATTITUDE|HI|महल ओरिजिनल|हमें झुकाने का ख़्वाब मत देखो,\nहम उन पेड़ों में से हैं जो आँधी में भी सीधे रहते हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Aaine mein dekh kar khud se kehta hoon,\nTere jaisa koi aur is shaher mein nahi.
+ATTITUDE|HINGLISH|Mahal Originals|Badla lene ki aadat nahi meri,\nBas waqt aane par hisaab zaroor karta hoon.
+ATTITUDE|HI|डीके क़लम|जो हमारे ख़िलाफ़ बोलते हैं,\nउन्हें शुक्रिया क्योंकि वही हमारा फ्री प्रचार करते हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Humari entry par log chup ho jaate hain,\nKyunki unhein pata hai ab khel humara hai.
+ATTITUDE|HINGLISH|Mahal Originals|Kisi ke peeche bhagna humari aadat nahi,\nJo humare laayak hoga woh khud saath chalega.
+ATTITUDE|HI|महल ओरिजिनल|अरे हम वो हैं जो ख़ामोश रहकर भी शोर मचा दें,\nतुम्हारा चिल्लाना हमारे सामने कुछ नहीं।
+ATTITUDE|HINGLISH|Dk Kalam|Humse dosti sabse badi daulat hai,\nAur dushmani sabse badi galti.
+ATTITUDE|HINGLISH|Mahal Originals|Jahan tumhare bahaane khatam hote hain,\nWahin se humari shuruaat hoti hai.
+ATTITUDE|HI|डीके क़लम|हमारी पहचान हमारी मेहनत से है,\nकिसी की सिफ़ारिश से नहीं।
+ATTITUDE|HINGLISH|Dk Kalam|Khud ki nazron mein sahi raho,\nZamaana toh waise bhi jalne ke liye baitha hai.
+ATTITUDE|HINGLISH|Mahal Originals|Haan thoda ziddi hoon par dil ka saaf hoon,\nJo sahi lage wahi karta hoon bina dare.
+ATTITUDE|HI|महल ओरिजिनल|जिसने हमें ठुकराया था,\nआज वो हमें दूर से देखकर ही मुस्कुराते हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Mujhe harane ke liye kismat nahi, himmat chahiye,\nAur woh har kisi ke paas nahi hoti.
+ATTITUDE|HINGLISH|Mahal Originals|Main sabse alag isliye nahi ki main khud ko bada maanta hoon,\nBalki isliye ki main bheed ki tarah sochta nahi.
+ATTITUDE|HI|डीके क़लम|अपनी शर्तों पर ज़िन्दगी जीता हूँ,\nकिसी के रहम पर नहीं।
+ATTITUDE|HINGLISH|Dk Kalam|Bina taaj ke bhi baadshah lagta hoon,\nKyunki mere andar khud ka bharosa bolta hai.
+ATTITUDE|HINGLISH|Mahal Originals|Jinhein meri kadak baatein buri lagti hain,\nWoh meethi jhooth sunne ki aadat daal lein.
+ATTITUDE|HI|महल ओरिजिनल|खेल शतरंज का हो या ज़िन्दगी का,\nबाज़ी आख़िर में हमारी ही होती है।
+ATTITUDE|HINGLISH|Dk Kalam|Aankhon mein sapne aur dil mein aag hai,\nIsliye mera andaaz sabse bebaak hai.
+ATTITUDE|HINGLISH|Mahal Originals|Dushman bhi aaj kal fan ban gaye hain mere,\nStatus chura kar khud ke naam se daalte hain.
+ATTITUDE|HI|डीके क़लम|हम वक़्त की रफ़्तार से चलते हैं,\nइसीलिए पीछे मुड़कर देखने की आदत नहीं।
+ATTITUDE|HINGLISH|Dk Kalam|Kuch log mujhe arrogant samajhte hain,\nAsal mein main bas fake logon se door rehta hoon.
+ATTITUDE|HINGLISH|Mahal Originals|Humari muskurahat dekh kar log confuse ho jaate hain,\nKi hum khush hain ya kuch bada plan kar rahe hain.
+ATTITUDE|HI|महल ओरिजिनल|ज़िद्दी हूँ तभी तो यहाँ तक पहुँचा हूँ,\nवरना रास्ते तो बहुत मुश्किल थे।
+ATTITUDE|HINGLISH|Dk Kalam|Chahe jitni bhi taareef karo ya burai,\nDono mere liye mere kaam ki gawaahi hain.
+ATTITUDE|HINGLISH|Mahal Originals|Jo izzat dega use double izzat milegi,\nAur jo aankh dikhayega use raasta dikhayenge.
+ATTITUDE|HI|डीके क़लम|हमारे बारे में वही लोग उल्टा बोलते हैं,\nजो सामने आने से डरते हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Apne rule khud banata hoon aur khud hi follow karta hoon,\nDoosron ki salah mujhe pasand nahi.
+ATTITUDE|HINGLISH|Mahal Originals|Main woh kitaab hoon jo har kisi ke samajh nahi aati,\nPadhne wale sirf cover dekh kar darr jaate hain.
+ATTITUDE|HI|महल ओरिजिनल|अपनी ताक़त पर भरोसा रखो,\nदुनिया तो सिर्फ़ तमाशा देखने आती है।
+ATTITUDE|HINGLISH|Dk Kalam|Mujhe copy karna aasaan hai meri jaan,\nPar mere jaisa ban paana namumkin.
+ATTITUDE|HINGLISH|Mahal Originals|Sher jab dahadta hai toh poora jungle sunta hai,\nBhedon ki cheekhon ka koi matlab nahi hota.
+ATTITUDE|HI|डीके क़लम|हमारी सोच और हमारी चाल,\nदोनों का कोई मुकाबला नहीं है।
+ATTITUDE|HINGLISH|Dk Kalam|Sasta nahi hoon ki har kisi ko mil jaaun,\nMain keemat bhi badi rakhta hoon aur kirdaar bhi.
+ATTITUDE|HINGLISH|Mahal Originals|Na kabhi jhuka hoon, na kabhi toot kar bikhra hoon,\nMera naam hi kaafi hai meri kahani ke liye.
+ATTITUDE|HI|महल ओरिजिनल|दूसरों से तुलना करना बंद करो,\nहम अपने आप में एक ब्रांड हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Aag se khelne ki aadat hai meri,\nChingaariyon se main nahi darta.
+ATTITUDE|HINGLISH|Mahal Originals|Tumhare jaise hazaar aaye aur gaye,\nHum kal bhi yahin the aur aaj bhi yahin hain.
+ATTITUDE|HI|डीके क़लम|दिखावा करना हमें पसंद नहीं,\nहमारा रुतबा हमारी सादगी में ही दिखता है।
+ATTITUDE|HINGLISH|Dk Kalam|Main sabko maaf kar deta hoon,\nPar dobara unhein apni zindagi mein jagah nahi deta.
+ATTITUDE|HINGLISH|Mahal Originals|Raasta chahe kitna bhi kathin ho,\nMera junoon har mod par jeet jaata hai.
+ATTITUDE|HI|महल ओरिजिनल|क़दम संभलकर रखना जनाब,\nहमारा मिज़ाज मौसम से ज़्यादा तेज़ बदलता है।
+ATTITUDE|HINGLISH|Dk Kalam|Log kehte hain main badal gaya hoon,\nAsal mein maine logon ko pehchaanna seekh liya hai.
+ATTITUDE|HINGLISH|Mahal Originals|Jis din maine apna roop dikha diya,\nUs din sabki kahani badal jaayegi.
+ATTITUDE|HI|डीके क़लम|अपनी ख़ुशी के लिए किसी के आगे झुकना,\nमेरी डिक्शनरी में नहीं है।
+ATTITUDE|HINGLISH|Dk Kalam|Sabar rakho, jab mera waqt aayega,\nToh sabke sawaalon ke jawab khud mil jaayenge.
+ATTITUDE|HINGLISH|Mahal Originals|Shaan se chalte hain hum is duniya mein,\nKisi ke naam ka sahara nahi lete.
+ATTITUDE|HI|महल ओरिजिनल|ख़ुद पर यक़ीन हो तो हर मंज़िल छोटी लगती है,\nऔर हर मुश्किल आसान हो जाती है।
+ATTITUDE|HINGLISH|Dk Kalam|Har kisi ke saath hansna zaroori nahi,\nApni keemat khud samajhna zaroori hai.
+ATTITUDE|HINGLISH|Mahal Originals|Humari personality ki alag hi class hai,\nHar kisi ki aukaat mein nahi aati.
+ATTITUDE|HI|डीके क़लम|भीड़ से अलग चलना ही असली हिम्मत है,\nबाक़ी सब तो सिर्फ़ रास्ता दोहराते हैं।
+ATTITUDE|HINGLISH|Dk Kalam|Meri kamyaabi dekh kar logon ke chehre utar jaate hain,\nAur yehi meri sabse badi jeet hai.
+ATTITUDE|HINGLISH|Mahal Originals|Hum woh hain jo toote tukdon se bhi mahal bana dete hain,\nHumse muqaabla mat karna.
+ATTITUDE|HI|महल ओरिजिनल|बुलंद इरादे और बेबाक अंदाज़,\nयही है हमारी असली पहचान।
+ATTITUDE|HINGLISH|Dk Kalam|Darr ko peeche chhod kar aage badhta hoon,\nIsiliye har manzil mera intezaar karti hai.
+ATTITUDE|HINGLISH|Mahal Originals|Sirf naam nahi, dabdaba bhi rakhte hain hum,\nJo samajh gaya woh salaam karta hai.
+ATTITUDE|HI|डीके क़लम|ज़्यादा शोर नहीं, सिर्फ़ शानदार नतीजे देते हैं हम,\nयही हमारा स्टाइल है।
+ATTITUDE|HINGLISH|Dk Kalam|Na kisi se shikwa na kisi ka ehsaan,\nApni mehnat par khada hai yeh insaan.
+ATTITUDE|HINGLISH|Mahal Originals|Jo log mujhe chhota samajhte the,\nAaj woh mera level dekh kar hairaan hain.
+ATTITUDE|HI|महल ओरिजिनल|जुनून इतना गहरा रखो कि हार भी शर्मिंदा हो जाए,\nऔर जीत ख़ुद चलकर आए।
+ATTITUDE|HINGLISH|Dk Kalam|Sabse alag soch rakhta hoon isliye akela dikhta hoon,\nPar akela sher bhi sab par bhaari hota hai.
+ATTITUDE|HINGLISH|Mahal Originals|Apni respect sabse pehle rakho,\nBaaki duniya apne aap line mein aa jaayegi.
+ATTITUDE|HI|डीके क़लम|हमारा दम सिर्फ़ बातों में नहीं,\nहमारे हौसलों और काम में दिखता है।
+SAD|HINGLISH|Mahal Originals|Chalte chalte thak gaya hoon is safar mein,\nAb bas thodi si khaamoshi aur sukoon chahiye.
+SAD|HINGLISH|Dk Kalam|Aankhon mein gehri udaasi hai aajkal,\nLagta hai dil ne rona bhi chhod diya.
+SAD|HI|महल ओरिजिनल|ज़िन्दगी ने कुछ यूँ सबक सिखाया,\nकि अब हर मुस्कुराहट के पीछे दर्द नज़र आता है।
+SAD|HINGLISH|Mahal Originals|Baarish ruk jaati hai par aankhon ka mausam nahi badalta,\nKuch gham saalon tak saath chalte hain.
+SAD|HINGLISH|Dk Kalam|Sabke saamne hasna meri majboori ban gayi hai,\nWarna log sawaal karte hain aur mere paas jawab nahi.
+SAD|HI|डीके क़लम|बहुत भीड़ थी आज शहर के बाज़ारों में,\nपर दिल फिर भी बेहद उदास और अकेला था।
+SAD|HINGLISH|Mahal Originals|Shaam dhalte hi dil bhaari ho jaata hai,\nJaise kisi puraani yaad ne darwaaza khatkhataya ho.
+SAD|HINGLISH|Mahal Originals|Kuch baatein dil ke kone mein hi dafan reh jaati hain,\nKyunki unhein kehne ke liye lafz kam pad jaate hain.
+SAD|HI|महल ओरिजिनल|ख़ुद को बहलाते बहलाते वक़्त निकल गया,\nमगर उदासी ने हमारा साथ नहीं छोड़ा।
+SAD|HINGLISH|Dk Kalam|Aajkal kisi se baat karne ka mann nahi karta,\nBas chup chaap khidki ke paas baithna accha lagta hai.
+SAD|HINGLISH|Mahal Originals|Jisne humein hansaana sikhaya tha,\nAaj usi ki yaad humein sabse zyada rulati hai.
+SAD|HI|डीके क़लम|आँसू तो रुक गए हैं आँखों में,\nमगर दिल के अंदर आज भी बारिश होती है।
+SAD|HINGLISH|Mahal Originals|Kitni mushkil hoti hai woh shaam,\nJab koi apna hokar bhi paas na ho.
+SAD|HINGLISH|Mahal Originals|Humne har gham ko muskura kar sah liya,\nAur duniya ne humein befikar samajh liya.
+SAD|HI|महल ओरिजिनल|कितना अकेला पड़ जाता है इंसान तब,\nजब उसे समझने वाला कोई नहीं रहता।
+SAD|HINGLISH|Dk Kalam|Bujh chuki hain sab umeedein ab dil ki,\nBas ek thandi hawa aur khamosh raat baaki hai.
+SAD|HINGLISH|Mahal Originals|Tute hue taare dekh kar bhi kya maangta,\nJo apna tha wahi saath chhod chuka tha.
+SAD|HI|डीके क़लम|ज़िन्दगी का हर पन्ना आजकल उदास लगता है,\nजैसे किसी ने ख़ुशियों के रंग मिटा दिए हों।
+SAD|HINGLISH|Mahal Originals|Kuch zakhm aise hote hain jo waqt se bhi nahi bharte,\nBas unke saath jeene ki aadat ho jaati hai.
+SAD|HINGLISH|Mahal Originals|Neend nahi aati ab raaton ko,\nHar khayal bas purane waqt mein le jaata hai.
+SAD|HI|महल ओरिजिनल|इतना ख़ामोश हो गया हूँ मैं आजकल,\nकि अपनी ही धड़कनें शोर जैसी लगती हैं।
+SAD|HINGLISH|Dk Kalam|Kabhi socha na tha itna kamzor pad jaaunga,\nPar kuch haalaaton ne poora tod kar rakh diya.
+SAD|HINGLISH|Mahal Originals|Chehre ki hansi bas ek parda hai,\nUske peeche kitne toofan chhupe hain koi nahi jaanta.
+SAD|HI|डीके क़लम|लोग पूछते हैं इतने चुप क्यों रहते हो,\nकैसे बताऊँ कि अंदर से सब टूट चुका है।
+SAD|HINGLISH|Mahal Originals|Aaj bhi jab koi puraani baat yaad aati hai,\nAankhein bhar aati hain bina kisi wajah ke.
+SAD|HINGLISH|Mahal Originals|Safar lamba hai aur humsafar koi nahi,\nBas yaadon ka ek jhola saath chal raha hai.
+SAD|HI|महल ओरिजिनल|दिल उदास हो तो हर मौसम बेरंग लगता है,\nचाहे बाहर कितनी ही रौनक़ क्यों न हो।
+SAD|HINGLISH|Dk Kalam|Sukh ke din jaise hawa ki tarah guzar gaye,\nAur gham ke lamhe jaise wahin tham gaye.
+SAD|HINGLISH|Mahal Originals|Ek ajeeb sa boj hai seene mein aaj,\nNa kisi se keh paate hain, na khud seh paate hain.
+SAD|HI|डीके क़लम|बहुत रोया है मेरा मन आज भी ख़ामोशी में,\nबस चेहरा दुनिया के लिए सँवार कर रखा है।
+SAD|HINGLISH|Mahal Originals|Waqt ke saath log chehre nahi, dil bhi badal lete hain,\nAur humein sirf unka intezaar karna aata hai.
+SAD|HINGLISH|Mahal Originals|Chaha tha bas thoda sa pyaar aur sukoon,\nMagar naseeb ne sirf tanhaai aur dard diya.
+SAD|HI|महल ओरिजिनल|अब तो ख़ुद से भी बात करने का जी नहीं करता,\nलगता है हर उम्मीद ने दम तोड़ दिया है।
+SAD|HINGLISH|Dk Kalam|Baadal bhi aaj lagta hai mere gham mein baras rahe hain,\nHar boond jaise koi adhoori baat keh rahi ho.
+SAD|HINGLISH|Mahal Originals|Sabke paas koi na koi sahara hota hai,\nBas hum hi bheed mein khud ko sambhaalte rehte hain.
+SAD|HI|डीके क़लम|कभी बहुत ख़ुशमिज़ाज हुआ करते थे हम भी,\nमगर वक़्त के थपेड़ों ने ख़ामोश बना दिया।
+SAD|HINGLISH|Mahal Originals|Haalaat ne itna majboor kar diya hai,\nKi ab muskurana bhi ek koshish lagta hai.
+SAD|HINGLISH|Mahal Originals|Dil mein hazaron baatein hain kehne ko,\nPar samajhne wala koi kareeb nahi bacha.
+SAD|HI|महल ओरिजिनल|रात के सन्नाटे में आँसू ख़ुद ही बह निकलते हैं,\nजैसे दिल अपना बोझ हल्का कर रहा हो।
+SAD|HINGLISH|Dk Kalam|Jitna sabr rakho, imtehaan utna hi bada hota hai,\nShayad zindagi ko mera hansna pasand nahi.
+SAD|HINGLISH|Mahal Originals|Har muskaan ab thodi thaki hui lagti hai,\nJaise kisi ne andar se sab khali kar diya ho.
+SAD|HI|डीके क़लम|वफ़ा की तलाश में हमने सब खो दिया,\nऔर हाथ में सिर्फ़ उदासी की धूल रह गई।
+SAD|HINGLISH|Mahal Originals|Kisi ne sach hi kaha tha,\nZyada mehsoos karne wale log hi sabse zyada udaas rehte hain.
+SAD|HINGLISH|Mahal Originals|Aaj bhi teri jagah wahi khali kursi hai,\nJahan kabhi humari hansi gunjti thi.
+SAD|HI|महल ओरिजिनल|बहुत संभालकर रखा था ख़ुद को,\nमगर एक छोटी सी याद ने फिर बिखेर दिया।
+SAD|HINGLISH|Dk Kalam|Ab kisi se koi shikayat nahi bachi,\nJo jaana tha woh ja chuka hai.
+SAD|HINGLISH|Mahal Originals|Dil ka haal poochne wale bahut mil jaate hain,\nPar samajhne wala koi ek hi hota hai.
+SAD|HI|डीके क़लम|मेरी उदासी अब मेरी परछाई बन गई है,\nधूप हो या छाँव, साथ नहीं छोड़ती।
+SAD|HINGLISH|Mahal Originals|Kuch din bina baat kiye hi guzar jaate hain,\nJaise zindagi ne humein bhi bhula diya ho.
+SAD|HINGLISH|Mahal Originals|Gham ki kitaab mein mere naam se kai panne hain,\nHar panna bas adhoori khwahishon ki kahani hai.
+SAD|HI|महल ओरिजिनल|हँसी के पीछे छुपा दर्द कोई नहीं देखता,\nसब बस ऊपर की चमक देखकर फ़ैसला करते हैं।
+SAD|HINGLISH|Dk Kalam|Raat ki thandi hawa jab chehre ko chhooti hai,\nTab har bhooli hui yaad aankhon mein tair jaati hai.
+SAD|HINGLISH|Mahal Originals|Kahin door chale jaane ka mann karta hai,\nJahan na koi jaan pehchaan ho na koi dard.
+SAD|HI|डीके क़लम|थकान अब शरीर की नहीं, दिल की हो गई है,\nइसलिए आराम करने से भी चैन नहीं मिलता।
+SAD|HINGLISH|Mahal Originals|Aansuon ko rokne ki aadat si ho gayi hai,\nAb rona bhi chup chaap aata hai.
+SAD|HINGLISH|Mahal Originals|Sabke liye main mazboot ban kar raha,\nBas apne liye koi sahara na dhoond paaya.
+SAD|HI|महल ओरिजिनल|ज़िन्दगी ने सारे रंग फीके कर दिए,\nअब तो बस काली रातें और ख़ामोशी है।
+SAD|HINGLISH|Dk Kalam|Teri khamoshi ne mujhe andar se maar diya,\nKaash tune ek baar gussa hi kar liya hota.
+SAD|HINGLISH|Mahal Originals|Woh pal jo sabse khoobsurat lagte the,\nAaj wahi sabse zyada takleef dete hain.
+SAD|HI|डीके क़लम|दिल का दर्द कभी पुराना नहीं होता,\nबस इंसान उसे छुपाने में माहिर हो जाता है।
+SAD|HINGLISH|Mahal Originals|Humne bhi sapne dekhe the rangon bhare,\nMagar kismat ne sirf siyahi hi di.
+SAD|HINGLISH|Mahal Originals|Be-wajah hi aankhein bhar aati hain kabhi kabhi,\nShayad dil mein abhi bhi bojh baaki hai.
+SAD|HI|महल ओरिजिनल|जिनसे उम्मीद थी कि वो संभाल लेंगे,\nउन्हीं की बातों ने सबसे ज़्यादा गिरा दिया।
+SAD|HINGLISH|Dk Kalam|Udaasi ke is daur mein koi geet bhi accha nahi lagta,\nHar dhun bas tera hi zikr karti hai.
+SAD|HINGLISH|Mahal Originals|Bichhadna zaroori nahi tha shayad,\nPar waqt ne humein alag raahon par la khada kiya.
+SAD|HI|डीके क़लम|बहुत से लोग हैं मेरे आस पास,\nफिर भी मन अंदर से बिलकुल वीरान है।
+SAD|HINGLISH|Mahal Originals|Ab kisi ke aane ki khushi hoti hai na jaane ka darr,\nDil ab bilkul sunn sa ho gaya hai.
+SAD|HINGLISH|Mahal Originals|Har baar humne hi sab kuch samjha aur maana,\nPhir bhi sabse zyada dosh humein hi mila.
+SAD|HI|महल ओरिजिनल|रातें अब काटना भारी पड़ता है,\nक्योंकि यादें अपना वक़्त तय नहीं करतीं।
+SAD|HINGLISH|Dk Kalam|Aankhon ke neeche ki gehraai sab kuch keh deti hai,\nKi pichli kitni raatein maine jaag kar guzaari hain.
+SAD|HINGLISH|Mahal Originals|Khush rehne ki acting ab mushkil lagti hai,\nPar kya karein, duniya ko sach pasand nahi.
+SAD|HI|डीके क़लम|कुछ रिश्ते बस वक़्त की क़ैद में रह जाते हैं,\nदिल तो वहीं रुक जाता है मगर उम्र आगे निकल जाती है।
+SAD|HINGLISH|Mahal Originals|Saans lena toh sirf ek majboori hai,\nJeena toh kab ka chhod chuka hai yeh dil.
+SAD|HINGLISH|Mahal Originals|Meri kahani mein har baar khamoshi jeet jaati hai,\nAur main har baar lafzon se haar jaata hoon.
+SAD|HI|महल ओरिजिनल|कभी किसी को अपना सब कुछ मत बनाना,\nक्योंकि जब वो जाता है तो कुछ नहीं बचता।
+SAD|HINGLISH|Dk Kalam|Khamosh aankhein sabse zyada sach bolti hain,\nBas padhne wala dil hona chahiye.
+SAD|HINGLISH|Mahal Originals|Jis din tumhe meri kami mehsoos hogi,\nUss din main bahut door nikal chuka hunga.
+SAD|HI|डीके क़लम|आज फिर हवा में वही पुरानी उदासी है,\nलगता है मौसम को भी मेरा हाल पता चल गया।
+SAD|HINGLISH|Mahal Originals|Kuch baatein unkaahi reh jaati hain,\nAur unhi ke saath poori zindagi guzar jaati hai.
+SAD|HINGLISH|Mahal Originals|Dard chhupate chhupate aisa haal ho gaya,\nKi ab khud ko bhi samajh nahi aata main kaisa hoon.
+SAD|HI|महल ओरिजिनल|दिल से निकली हर आह ख़ामोश हो गई,\nशायद मेरी दुआएँ भी थक कर सो गईं।
+SAD|HINGLISH|Dk Kalam|Har baar nayi shuruaat ki koshish karta hoon,\nPar purana dard phir raasta rok leta hai.
+SAD|HINGLISH|Mahal Originals|Aaj bhi shaam ko chaai ka dusra cup khali rehta hai,\nBas yahi chhoti si baat dil tod deti hai.
+SAD|HI|डीके क़लम|आख़िर कब तक ख़ुद को यूँ ही दिलासा देते रहें,\nअब तो दर्द को भी थक जाना चाहिए था।
+SAD|HINGLISH|Mahal Originals|Zindagi ki bheed mein kho gaya woh insaan,\nJo kabhi har baat par dil se hansta tha.
+SAD|HINGLISH|Mahal Originals|Gham itne gehre ho gaye ki ab muskaan bhi udaas lagti hai,\nShayad yahi zindagi ka asli chehra hai.
+BEWAFA|HINGLISH|Mahal Originals|Bewafai ki hadd dekho sahib,\nHumein chhod kar bhi humari hi kami batate rahe.
+BEWAFA|HINGLISH|Dk Kalam|Tune bharosa tod kar sab kuch jeet liya,\nAur maine wafa nibha kar khud ko haar diya.
+BEWAFA|HI|डीके क़लम|बेवफ़ाओं की महफ़िल में वफ़ा का ज़िक्र मत करना,\nयहाँ लोग दिल भी मतलब से लगाते हैं।
+BEWAFA|HINGLISH|Mahal Originals|Waade karne wale sabse pehle badal jaate hain,\nAur hum unhein aaj bhi sacha maante rehte hain.
+BEWAFA|HINGLISH|Mahal Originals|Tere chehre par jo masoomiyat thi,\nUske peeche kitna bada dhoka tha ab samajh aaya.
+BEWAFA|HI|महल ओरिजिनल|धोखा भी अजीब इम्तिहान लेता है,\nजिस पर सबसे ज़्यादा यक़ीन हो वही ज़ख़्म देता है।
+BEWAFA|HINGLISH|Dk Kalam|Humari wafa ko tune kamzori samajh liya,\nAb apni galti par pachtana mat.
+BEWAFA|HINGLISH|Mahal Originals|Rishta todna tha toh seedha keh deta,\nBewajah bahaanon se dil todna kyun zaroori tha.
+BEWAFA|HI|डीके क़लम|उनकी जुबान पर कुछ और था दिल में कुछ और,\nहम मासूम थे जो हर बात को सच मान बैठे।
+BEWAFA|HINGLISH|Mahal Originals|Aaj samajh aaya ki log badalte nahi,\nBas unka asli chehra saamne aa jaata hai.
+BEWAFA|HINGLISH|Mahal Originals|Jisne humein tanha chhoda beech raaste mein,\nAaj woh khud kisi aur ke peeche bhaag raha hai.
+BEWAFA|HI|महल ओरिजिनल|बहुत शौक़ था उन्हें दिलों से खेलने का,\nऔर हमने भी नादानी में अपना दिल सौंप दिया।
+BEWAFA|HINGLISH|Dk Kalam|Bewafa log aansuon ki bhasha nahi samajhte,\nUnhein toh sirf apna fayda dikhta hai.
+BEWAFA|HINGLISH|Mahal Originals|Tune chhod diya koi gila nahi mujhe,\nShukriya ki tune logon ki pehchaan sikha di.
+BEWAFA|HI|डीके क़लम|मीठी बातों में ज़हर छुपाकर पिलाया उन्होंने,\nऔर हम इसे मोहब्बत का नाम देते रहे।
+BEWAFA|HINGLISH|Mahal Originals|Meri aankhon mein jhoothi tasalli de kar,\nWoh kisi aur ke khwaabon mein kho gaye.
+BEWAFA|HINGLISH|Mahal Originals|Ab kisi ke kasam waade par yakeen nahi hota,\nKyunki sabse bada jhooth tere hi lafzon se suna tha.
+BEWAFA|HI|महल ओरिजिनल|हमने उन्हें ख़ुदा मानकर पूजा था,\nऔर उन्होंने हमें खिलौना समझकर तोड़ दिया।
+BEWAFA|HINGLISH|Dk Kalam|Ek bewafa ki yaad ne sabak aisa diya,\nAb hum dil se nahi dimaag se sochte hain.
+BEWAFA|HINGLISH|Mahal Originals|Jinke liye sab kuch bhula diya humne,\nUnhone humein ek pal mein bhula diya.
+BEWAFA|HI|डीके क़लम|वक़्त बदला तो तेरे तेवर भी बदल गए,\nहालाँकि हमारे जज़्बात आज भी वही हैं।
+BEWAFA|HINGLISH|Mahal Originals|Fareb ke is bazaar mein sacha pyaar kahan milta hai,\nYahan toh har koi matlab ka sauda karta hai.
+BEWAFA|HINGLISH|Mahal Originals|Dhoka dene ke liye dushman ki zaroorat nahi hoti,\nAksar apne hi sabse badi chot de jaate hain.
+BEWAFA|HI|महल ओरिजिनल|कसम खाई थी साथ जीने मरने की,\nमगर थोड़ा सा फ़ायदा दिखा तो रास्ता बदल लिया।
+BEWAFA|HINGLISH|Dk Kalam|Woh muskura kar humein barbaad kar gaye,\nAur hum phir bhi unki khair mangte rahe.
+BEWAFA|HINGLISH|Mahal Originals|Sabke saamne apna banaya aur peeth peeche giraya,\nYehi toh hoti hai asli bewafai.
+BEWAFA|HI|डीके क़लम|तुम्हारी बेवफ़ाई का कोई जवाब नहीं,\nतुमने मुस्कुराते हुए मेरा घर जला दिया।
+BEWAFA|HINGLISH|Mahal Originals|Bharosa karna agar gunaah hai,\nToh haan maine tum par sabse bada gunaah kiya.
+BEWAFA|HINGLISH|Mahal Originals|Dil mein koi aur tha aur zubaan par humara naam,\nKitna khoobsurat khel khela tune.
+BEWAFA|HI|महल ओरिजिनल|जब मतलब निकल गया तो हमें पहचानना बंद कर दिया,\nयही आज की दुनिया की सच्चाई है।
+BEWAFA|HINGLISH|Dk Kalam|Humare saath bitaaye pal tere liye timepass the,\nPar mere liye woh poori zindagi ban gaye.
+BEWAFA|HINGLISH|Mahal Originals|Ab toh tujhe bewafa kehna bhi bura nahi lagta,\nKyunki sach ko chhupana mushkil hota hai.
+BEWAFA|HI|डीके क़लम|जिन हाथों को थामकर दुनिया जीतना चाहा,\nउन्हीं हाथों ने मुझे अँधेरे में धकेल दिया।
+BEWAFA|HINGLISH|Mahal Originals|Tu jaata raha aur maine rokna bhi munasib na samjha,\nKyunki badalte hue log rukte nahi hain.
+BEWAFA|HINGLISH|Mahal Originals|Chalo achha hua tune jhooth jaldi bol diya,\nWarna aur zyada bharosa kar baithta.
+BEWAFA|HI|महल ओरिजिनल|उनकी फ़ितरत में ही बदलना लिखा था,\nहमने बेकार में ही वफ़ा की उम्मीद लगाई।
+BEWAFA|HINGLISH|Dk Kalam|Tera chehra dekh kar kabhi sukoon milta tha,\nAaj teri parchhai se bhi nafrat hoti hai.
+BEWAFA|HINGLISH|Mahal Originals|Kisi ne pehli baar nahi, har baar tod kar rakha,\nPar bewafa ko kabhi apni galti nahi dikhti.
+BEWAFA|HI|डीके क़लम|अब तो ख़ुद से ही डर लगता है मुझे,\nकहीं फिर से किसी झूठे चेहरे पर भरोसा न कर लूँ।
+BEWAFA|HINGLISH|Mahal Originals|Jhoothi mohabbat ki umr bas zaroorat tak hoti hai,\nZaroorat khatam toh pyaar bhi khatam.
+BEWAFA|HINGLISH|Mahal Originals|Badi aasaani se keh diya tune 'alvida',\nJaise humari saalon ki mohabbat kuch thi hi nahi.
+BEWAFA|HI|महल ओरिजिनल|बेवफ़ाई का इनाम भी ख़ूब दिया तुमने,\nसारी दुनिया के सामने तमाशा बना दिया।
+BEWAFA|HINGLISH|Dk Kalam|Jo apne na ho sake woh kisi ke kya honge,\nDhoka dena toh unki aadat mein shaamil hai.
+BEWAFA|HINGLISH|Mahal Originals|Mera dil tod kar jo khush hain,\nEk din unka bhi aaina sach bol uthega.
+BEWAFA|HI|डीके क़लम|तेरे हर झूठ को मैंने प्यार से सच मान लिया,\nशायद यही मेरी सबसे बड़ी हार थी।
+BEWAFA|HINGLISH|Mahal Originals|Mohabbat mein hisaab nahi karte hum,\nPar bewafai ka hisaab waqt zaroor karta hai.
+BEWAFA|HINGLISH|Mahal Originals|Ab toh yaad bhi nahi aati teri wafa ki baatein,\nBas tere dhoke ka sabak zinda hai.
+BEWAFA|HI|महल ओरिजिनल|जो कभी मेरी हर ख़ुशी की वजह थे,\nआज उन्हीं की वजह से मेरी नींदें उड़ी हैं।
+BEWAFA|HINGLISH|Dk Kalam|Dhoka khana zaroori tha zindagi mein,\nTabhi toh asli aur nakli ka farq samajh aaya.
+BEWAFA|HINGLISH|Mahal Originals|Bina wajah door hone wale aksar,\nKisi naye wajah ke milne par jaate hain.
+BEWAFA|HI|डीके क़लम|मेरी वफ़ा पर शक करने वालों,\nज़रा अपने गिरेबान में भी झाँक कर देख लो।
+BEWAFA|HINGLISH|Mahal Originals|Woh jo bade daave karte the mohabbat ke,\nEk chhoti si aazmaish mein hi bikhar gaye.
+BEWAFA|HINGLISH|Mahal Originals|Jisko humne har duaa mein maanga,\nUsi ne humein bad-dua ki tarah chhod diya.
+BEWAFA|HI|महल ओरिजिनल|ज़ख़्म देने वाले ही मरहम लगाने की बात करते हैं,\nकैसी अजीब है ये दुनिया की रीत।
+BEWAFA|HINGLISH|Dk Kalam|Nafrat bhi nahi hai tujhse, bas bharosa khatam hua,\nAb tu mera maazi hai, haal nahi.
+BEWAFA|HINGLISH|Mahal Originals|Humari sachai unhein hazam nahi hui,\nKyunki woh jhooth ke aadhi ban chuke the.
+BEWAFA|HI|डीके क़लम|धोखा देने के बाद लोग कितने मज़े से सोते हैं,\nऔर सच निभाने वाले रात भर जागते हैं।
+BEWAFA|HINGLISH|Mahal Originals|Teri badalti hui nazron ne sab kuch bata diya,\nLafzon ki zaroorat hi nahi padi.
+BEWAFA|HINGLISH|Mahal Originals|Koi itna patthar dil kaise ho sakta hai,\nKi roote hue insaan ko chhod kar muskura de.
+BEWAFA|HI|महल ओरिजिनल|बेवफ़ाई करके तुमने क्या पा लिया,\nसिर्फ़ एक सच्चे दिल की दुआएँ खो दीं।
+BEWAFA|HINGLISH|Dk Kalam|Ab kisi par jaan chhidakne ki galti nahi hogi,\nTeri bewafai ne mujhe pathar bana diya.
+BEWAFA|HINGLISH|Mahal Originals|Jo waada karke mukar jaaye,\nUse apna kehna khud ko dhoka dena hai.
+BEWAFA|HI|डीके क़लम|मतलबी यारों और बेवफ़ा दिलदारों से,\nजितनी दूर रहो उतना ही सुकून मिलता है।
+BEWAFA|HINGLISH|Mahal Originals|Humne usko chaaha jisne kisi aur ko chaaha,\nKya khubsurat dhoka likha tha kismat ne.
+BEWAFA|HINGLISH|Mahal Originals|Aaj bhi teri jhoothi muskaan yaad aati hai,\nAur khud par taras aa jaata hai.
+BEWAFA|HI|महल ओरिजिनल|दिल से खेलने वालों का अंजाम अच्छा नहीं होता,\nवक़्त हर किसी का हिसाब बराबर करता है।
+BEWAFA|HINGLISH|Dk Kalam|Gairon se shikayat kyun karein hum,\nJab apno ne hi peeth mein khanjar maara hai.
+BEWAFA|HINGLISH|Mahal Originals|Woh badal gaye toh koi hairani nahi,\nBas afsos hai ki hum hi nahi badal paaye.
+BEWAFA|HI|डीके क़लम|उनकी झूठी तसल्लियों से तंग आकर,\nहमने ख़ामोशी से अपना रास्ता अलग कर लिया।
+BEWAFA|HINGLISH|Mahal Originals|Pehle dost banke dil mein utre,\nPhir dushman banke saare raaz bikher diye.
+BEWAFA|HINGLISH|Mahal Originals|Jo aaj humari qadar nahi kar rahe,\nKal wahi humari kami par royenge.
+BEWAFA|HI|महल ओरिजिनल|बेवफ़ाई का ज़हर धीरे धीरे असर करता है,\nऔर इंसान हँसते हँसते टूट जाता है।
+BEWAFA|HINGLISH|Dk Kalam|Humne teri khatir apna guroor tak chhod diya,\nAur tune humein hi be-qadar samajh liya.
+BEWAFA|HINGLISH|Mahal Originals|Sach kaha hai kisi ne —\nBharosa ek baar toote toh rishta sirf naam ka reh jaata hai.
+BEWAFA|HI|डीके क़लम|झूठे वादों के सहारे कितने दिन जीते,\nआख़िर सच्चाई ने हमें जगा ही दिया।
+BEWAFA|HINGLISH|Mahal Originals|Tera dhoka mera sabse bada teacher tha,\nJisne mujhe khud se pyaar karna sikha diya.
+BEWAFA|HINGLISH|Mahal Originals|Humari chahat sachi thi isiliye chup rahe,\nWarna jawab dena humein bhi aata tha.
+BEWAFA|HI|महल ओरिजिनल|चलो अच्छा हुआ तुम वक़्त पर बेनक़ाब हो गए,\nवरना हम उम्र भर धोखे में ही रहते।
+TANHAAI|HINGLISH|Mahal Originals|Tanhaai mein baith kar aksar khud se baatein karta hoon,\nKyunki ab koi mera haal nahi poochta.
+TANHAAI|HINGLISH|Dk Kalam|Raat ke sannate mein sirf teri yaadein shor machati hain,\nBaaki saara shaher sukoon se sota hai.
+TANHAAI|HI|डीके क़लम|अकेलेपन की भी एक अलग ही ख़ामोश भाषा है,\nजो सिर्फ़ टूटे हुए लोग समझ पाते हैं।
+TANHAAI|HINGLISH|Mahal Originals|Har mehfil mein rehkar bhi akela hoon main,\nShayad mera dil aaj bhi purani jagah atka hai.
+TANHAAI|HINGLISH|Mahal Originals|Chaand ke saath baithkar guzarti hain meri raatein,\nNa koi shikayat, na koi intezaar.
+TANHAAI|HI|महल ओरिजिनल|यादों के इस समंदर में हर रोज़ डूबता हूँ,\nन किनारा मिलता है न सुकून।
+TANHAAI|HINGLISH|Dk Kalam|Akele rehna ab darr nahi lagta,\nBalki ab bheed se ghutan si hoti hai.
+TANHAAI|HINGLISH|Mahal Originals|Puraani chats padh kar aaj phir muskuraya,\nPhir achanak aankhon mein paani aa gaya.
+TANHAAI|HI|डीके क़लम|तनहाई का ये मौसम बड़ा बेरहम होता है,\nहर भूली हुई बात को फिर से जगा देता है।
+TANHAAI|HINGLISH|Mahal Originals|Suni sadkon par chalna pasand hai mujhe,\nKyunki wahan sirf meri parchhai saath chalti hai.
+TANHAAI|HINGLISH|Mahal Originals|Teri yaad ka koi waqt nahi hota,\nJab dil kamzor padta hai tabhi aa jaati hai.
+TANHAAI|HI|महल ओरिजिनल|कमरे की ख़ामोशी अब मेरे सबसे क़रीब है,\nन कोई सवाल करती है, न कोई झूठ बोलती है।
+TANHAAI|HINGLISH|Dk Kalam|Raat ke teen baje ka sannata sabse bhaari hota hai,\nUs waqt dil apna har raaz khol deta hai.
+TANHAAI|HINGLISH|Mahal Originals|Humne tanhaai ko apna saathi bana liya,\nKam se kam yeh saath chhodne ka waada todti nahi.
+TANHAAI|HI|डीके क़लम|भीड़ में खोए रहने से बेहतर है,\nअकेले रहकर ख़ुद को पहचान लेना।
+TANHAAI|HINGLISH|Mahal Originals|Kisi ek yaad ka bojh itna bhaari hota hai,\nKi poora din uske neeche guzar jaata hai.
+TANHAAI|HINGLISH|Mahal Originals|Teri khushboo aaj bhi kitaab ke pannon mein hai,\nChaha tha bhula dun, par bhula nahi paaya.
+TANHAAI|HI|महल ओरिजिनल|कितनी ही रातें सिर्फ़ छत को देखते हुए गुज़र गईं,\nन नींद आई, न तेरा ख़याल गया।
+TANHAAI|HINGLISH|Dk Kalam|Jis din se tune haath chhoda,\nHar jagah apna hona bhi adhoora lagta hai.
+TANHAAI|HINGLISH|Mahal Originals|Yaadein jab dastak deti hain raat ko,\nToh neend bina bataye chali jaati hai.
+TANHAAI|HI|डीके क़लम|अब तो ख़ामोश शामें ही मेरी सच्ची दोस्त हैं,\nइनमें न कोई धोखा है न कोई उम्मीद।
+TANHAAI|HINGLISH|Mahal Originals|Phone ki gallery mein aaj bhi kuch tasveerein hain,\nJinhe delete karne ki himmat nahi hoti.
+TANHAAI|HINGLISH|Mahal Originals|Tanha rehkar hi pata chala mujhe,\nKi khud ka saath kitna zaroori hota hai.
+TANHAAI|HI|महल ओरिजिनल|वक़्त सब कुछ मिटा देता है कहते हैं लोग,\nपर मेरी यादें तो आज भी ताज़ा हैं।
+TANHAAI|HINGLISH|Dk Kalam|Aasmaan mein taare ginte ginte subah ho jaati hai,\nPar dil ka bojh kam nahi hota.
+TANHAAI|HINGLISH|Mahal Originals|Kuch jagah abhi bhi tera naam likha hua hai,\nJaise mere dil ki deewarein aur mera sukoon.
+TANHAAI|HI|डीके क़लम|तनहाई में रोने का भी एक अलग सुकून है,\nकोई देखता नहीं और कोई सवाल नहीं करता।
+TANHAAI|HINGLISH|Mahal Originals|Dooriyan badh gayi hain magar yaadein wahi hain,\nHar shaam tera intezaar karna nahi chhoda.
+TANHAAI|HINGLISH|Mahal Originals|Sannate mein bhi tera naam sunai deta hai,\nItna gehra asar hai teri yaadon ka.
+TANHAAI|HI|महल ओरिजिनल|आज फिर वही पुराना गीत बज उठा,\nऔर एक पल में सारा बीता वक़्त सामने आ गया।
+TANHAAI|HINGLISH|Dk Kalam|Apne saaye se bhi baatein kar leta hoon ab,\nJab koi sunne wala nahi hota.
+TANHAAI|HINGLISH|Mahal Originals|Har insaan ke andar ek akela kamra hota hai,\nJahan woh kisi ko jaane ki ijazat nahi deta.
+TANHAAI|HI|डीके क़लम|अकेलापन सिखा देता है ख़ुद को संभालना,\nक्योंकि हर बार कोई थामने नहीं आता।
+TANHAAI|HINGLISH|Mahal Originals|Bichhadne ke baad sirf tasveer nahi bachti,\nBachti hain woh adhoori baatein jo kehni baaki thi.
+TANHAAI|HINGLISH|Mahal Originals|Dil mein tera ghar aaj bhi khali pada hai,\nNa koi aur aaya na tu wapas aaya.
+TANHAAI|HI|महल ओरिजिनल|सर्द रात और गरम चाय की ख़ामोशी,\nबस इन्हीं में गुज़रती है मेरी तनहा ज़िन्दगी।
+TANHAAI|HINGLISH|Dk Kalam|Kabhi kabhi khamoshi shor se zyada dard deti hai,\nKyunki usmein sirf yaadein goonjti hain.
+TANHAAI|HINGLISH|Mahal Originals|Jab sab log apni neend mein hote hain,\nMain teri yaadon ke saath jaagta hoon.
+TANHAAI|HI|डीके क़लम|मेरे हिस्से में बस ख़ामोश रातें आई हैं,\nजो हर रोज़ तेरी कमी का एहसास दिलाती हैं।
+TANHAAI|HINGLISH|Mahal Originals|Humne har darwaaza band kar diya shor ke liye,\nAb bas tanhaai ka aangan shaant rehta hai.
+TANHAAI|HINGLISH|Mahal Originals|Puraane raaston par jab akele chalta hoon,\nHar mod par teri hansi yaad aati hai.
+TANHAAI|HI|महल ओरिजिनल|कुछ यादें दिल की तिजोरी में बंद रहती हैं,\nजिन्हें न खोला जा सकता है न फेंका जा सकता है।
+TANHAAI|HINGLISH|Dk Kalam|Chaand bhi samajhta hai meri tanhaai ko,\nTabhi toh har raat chup chaap saath deta hai.
+TANHAAI|HINGLISH|Mahal Originals|Sabke saath rehkar bhi adhoora mehsoos hota hai,\nShayad ab mujhe akele rehne ki aadat pad gayi hai.
+TANHAAI|HI|डीके क़लम|तेरे जाने के बाद मौसम तो कई बदले,\nमगर मेरे अंदर की तनहाई कभी नहीं बदली।
+TANHAAI|HINGLISH|Mahal Originals|Ab toh khamoshi se bhi dosti ho gayi hai,\nKam se kam yeh samajhti toh hai mujhe.
+TANHAAI|HINGLISH|Mahal Originals|Har shaam ki chaai ab thandi ho jaati hai,\nKyonki baaton mein koi saath nahi hota.
+TANHAAI|HI|महल ओरिजिनल|जब दिल थक जाता है भीड़ से,\nतो तनहाई सबसे अच्छी दवा बन जाती है।
+TANHAAI|HINGLISH|Dk Kalam|Tera zikr ab hawaon mein bhi mehsoos hota hai,\nJaise har shaam tujhe hi dhoondhti ho.
+TANHAAI|HINGLISH|Mahal Originals|Kisi ki yaad se bachkar kahan jaaoge,\nWoh toh saans ki tarah saath chalti hai.
+TANHAAI|HI|डीके क़लम|मेरी डायरी के हर पन्ने पर तेरा ही नाम है,\nजो तनहाई में मेरी सबसे बड़ी साथी है।
+TANHAAI|HINGLISH|Mahal Originals|Khali kamra aur dheemi roshni ka saath,\nIsi mein milti hai ab meri shaam ko raahat.
+TANHAAI|HINGLISH|Mahal Originals|Yaadein kabhi boodhi nahi hoti sahib,\nHar roz usi shiddat se saamne aa jaati hain.
+TANHAAI|HI|महल ओरिजिनल|अकेले चलना मुश्किल नहीं होता,\nमुश्किल होता है उस सफ़र को याद करना जो साथ शुरू हुआ था।
+TANHAAI|HINGLISH|Dk Kalam|Neend aankhon mein nahi, yaadon ke peeche chhup gayi,\nAur raat bas meri tanhaai ginti rahi.
+TANHAAI|HINGLISH|Mahal Originals|Jis shakhs ke saath ghanton baatein hoti thi,\nAaj usi ke bina poori raat khamosh guzarti hai.
+TANHAAI|HI|डीके क़लम|तनहा दिल की आहट कोई नहीं सुनता,\nबस चाँद और तारे गवाह बनकर रहते हैं।
+TANHAAI|HINGLISH|Mahal Originals|Ab toh shaher ki roshni bhi pheeki lagti hai,\nJabse dil ne tanhaai ko chuna hai.
+TANHAAI|HINGLISH|Mahal Originals|Khud ko dhoondte dhoondte itna door aa gaya,\nKi ab kisi se milne ki chahat nahi rahi.
+TANHAAI|HI|महल ओरिजिनल|बहुत ख़ामोश हो गई है मेरी दुनिया,\nन कोई आहट है न किसी के लौटने की उम्मीद।
+TANHAAI|HINGLISH|Dk Kalam|Har baar yaadon ko samet kar rakh deta hoon,\nPar raat aate hi phir bikhar jaati hain.
+TANHAAI|HINGLISH|Mahal Originals|Tanhaai mein insaan sabse zyada sacha hota hai,\nKyunki wahan koi dikhawa nahi hota.
+TANHAAI|HI|डीके क़लम|हमारी ख़ामोशी का भी एक अपना वक़्त होता है,\nजो हर किसी के हिस्से में नहीं आता।
+TANHAAI|HINGLISH|Mahal Originals|Baarish ki boondein aur purani yaadein,\nDono hi bina puchhe dil bheego jaati hain.
+TANHAAI|HINGLISH|Mahal Originals|Kabhi hum bhi mehfilon ki jaan hua karte the,\nAaj sirf apni tanhaai ke mehmaan hain.
+TANHAAI|HI|महल ओरिजिनल|दिल के एक कोने में तेरी तस्वीर आज भी महफ़ूज़ है,\nबाक़ी पूरी दुनिया से हमने किनारा कर लिया है।
+TANHAAI|HINGLISH|Dk Kalam|Ek akeli chai aur dher saare khayal,\nBas yahi ban gayi hai meri har shaam.
+TANHAAI|HINGLISH|Mahal Originals|Na jaane kitni raatein yun hi guzar gayi,\nBas tera naam sochte sochte.
+TANHAAI|HI|डीके क़लम|तनहाई ने सिखाया है कि ख़ुश रहने के लिए,\nभीड़ नहीं, मन की शांति चाहिए।
+TANHAAI|HINGLISH|Mahal Originals|Pata nahi kab tak yeh intezaar chalega,\nPar dil aaj bhi teri yaadon mein qaid hai.
+TANHAAI|HINGLISH|Mahal Originals|Aankhein band karta hoon toh wahi puraane pal dikhte hain,\nKholta hoon toh bas khaali kamra.
+TANHAAI|HI|महल ओरिजिनल|कुछ लोग चले जाते हैं मगर उनकी ख़ुशबू,\nकमरे की हवा में सालों तक ठहर जाती है।
+TANHAAI|HINGLISH|Dk Kalam|Raat bhar hawaon se baatein karta raha,\nLagta hai unhein bhi tera pata nahi maalum.
+TANHAAI|HINGLISH|Mahal Originals|Khamoshi ki chadar odh li hai humne,\nAb koi bhi shor humein jaga nahi sakta.
+TANHAAI|HI|डीके क़लम|जो पल साथ बिताए थे वो अब ख़्वाब लगते हैं,\nऔर तनहाई ही अब असली हक़ीक़त बन गई है।
+TANHAAI|HINGLISH|Mahal Originals|Tanhaai mein bhi tera ehsas zinda hai,\nShayad isiliye dil abhi tak dhadak raha hai.
+TANHAAI|HINGLISH|Mahal Originals|Khud se hi dosti kar li hai ab maine,\nIs rishte mein kabhi doori nahi aati.
+TANHAAI|HI|महल ओरिजिनल|अँधेरी रात का सन्नाटा कुछ कह जाता है,\nबस सुनने वाले को दिल से ख़ामोश होना पड़ता है।
+LOVE|HINGLISH|Mahal Originals|Teri ek muskaan par poori duniya waar doon,\nTu bas paas rahe, main har gham haar doon.
+LOVE|HINGLISH|Dk Kalam|Ishq toh sirf tujhse hi hua hai,\nBaaki sab toh bas waqt ke guzaarne ke bahaane the.
+LOVE|HI|डीके क़लम|तुम्हारा साथ मिल जाए तो ज़िन्दगी जन्नत है,\nवरना हर ख़ुशी अधूरी सी लगती है।
+LOVE|HINGLISH|Mahal Originals|Meri aankhon mein jhaank kar dekho,\nTumhe apne liye mohabbat ka samundar dikhega.
+LOVE|HINGLISH|Mahal Originals|Tum meri woh aadat ho jo kabhi chhoot nahi sakti,\nChahe jitni bhi dooriyan aa jaayein.
+LOVE|HI|महल ओरिजिनल|तेरी ख़ुशी में ही मेरी ख़ुशी बसी है,\nतू मुस्कुरा दे तो मेरी दुनिया सज जाती है।
+LOVE|HINGLISH|Dk Kalam|Har subah ka pehla khayal tu hai,\nAur har raat ki aakhiri dua bhi tu.
+LOVE|HINGLISH|Mahal Originals|Mohabbat mein lafzon ki zaroorat nahi hoti,\nAankhein hi saare jazbaat bayaan kar deti hain.
+LOVE|HI|डीके क़लम|इश्क़ में हर पल ख़ूबसूरत लगता है,\nजब दिल के सामने अपना महबूब होता है।
+LOVE|HINGLISH|Mahal Originals|Tera haath thaam kar chalna hai har raaste par,\nChahe dhoop ho ya baarish ka mausam.
+LOVE|HINGLISH|Mahal Originals|Suno, tum bohot khaas ho mere liye,\nItna ki shabdon mein batana mushkil hai.
+LOVE|HI|महल ओरिजिनल|दिल ने जब से तुझको चाहा है,\nहर दुआ में बस तेरा ही नाम आया है।
+LOVE|HINGLISH|Dk Kalam|Teri baaton mein jo jaadu hai,\nWoh kisi shayari mein kahan milta hai.
+LOVE|HINGLISH|Mahal Originals|Pyaar woh ehsaas hai jo bina kahe samajh aata hai,\nJaise baarish se pehle mitti ki khushboo.
+LOVE|HI|डीके क़लम|चाँद से भी प्यारा है तेरा चेहरा,\nएक नज़र देख लूँ तो सारा दिन संवर जाए।
+LOVE|HINGLISH|Mahal Originals|Agar zindagi ek kitaab hai toh tum uska sabse khoobsurat panna ho,\nJise main baar baar padhna chahta hoon.
+LOVE|HINGLISH|Mahal Originals|Tumhari hansi sun kar lagta hai,\nJaise har gham ne mujhse maafi maang li ho.
+LOVE|HI|महल ओरिजिनल|मेरी हर साँस पर तेरा नाम लिखा है,\nशायद इसीलिए ये दिल सिर्फ़ तेरे लिए धड़कता है।
+LOVE|HINGLISH|Dk Kalam|Tumhara hona hi meri sabse badi daulat hai,\nBaaki duniya ki cheezein toh bas dikhawa hain.
+LOVE|HINGLISH|Mahal Originals|Mohabbat sirf paane ka naam nahi,\nMohabbat kisi ki muskurahat bachane ka naam hai.
+LOVE|HI|डीके क़लम|जितना तुझको देखूँ उतना ही दिल भरता नहीं,\nतेरी मोहब्बत में कोई हद नज़र आती नहीं।
+LOVE|HINGLISH|Mahal Originals|Mera sukoon kisi shaher mein nahi,\nMera sukoon toh teri baahon mein milta hai.
+LOVE|HINGLISH|Mahal Originals|Chahe kitni bhi baar naraaz ho jao,\nManana mujhe sirf tujhe hi aata hai.
+LOVE|HI|महल ओरिजिनल|तुझसे मिलकर ज़िन्दगी को नया मक़सद मिला,\nजैसे अँधेरे में कोई रोशन चराग़ मिला।
+LOVE|HINGLISH|Dk Kalam|Ishq wahi sacha hai jo waqt ke saath aur gehra ho jaaye,\nNa ki bahaane bana kar door ho jaaye.
+LOVE|HINGLISH|Mahal Originals|Jab tum paas hote ho toh waqt ruk sa jaata hai,\nAur dil bas yahi pal rok lena chahta hai.
+LOVE|HI|डीके क़लम|तेरी मौजूदगी से ही रौनक़ है मेरे आँगन में,\nतेरे बिना ये शहर भी सूना लगता है।
+LOVE|HINGLISH|Mahal Originals|Tere saath chhoti si mulaqat bhi,\nSaal bhar ki khushi de jaati hai.
+LOVE|HINGLISH|Mahal Originals|Na jaane kaisa rishta hai tujhse,\nDoor rehkar bhi tu sabse kareeb lagta hai.
+LOVE|HI|महल ओरिजिनल|तुमसे मोहब्बत की है कोई सौदा नहीं,\nइसीलिए हर हाल में तुम्हारा ही साथ दूँगा।
+LOVE|HINGLISH|Dk Kalam|Teri aankhon mein jo chamak hai,\nWoh mere poore aasmaan ke taaron se badi hai.
+LOVE|HINGLISH|Mahal Originals|Har janam mein tujhe hi maangunga khuda se,\nKyunki tujh jaisa koi aur banaya hi nahi.
+LOVE|HI|डीके क़लम|तेरा नाम लबों पर आते ही चेहरे पर मुस्कान आ जाती है,\nयही तो सच्चे इश्क़ की सबसे प्यारी निशानी है।
+LOVE|HINGLISH|Mahal Originals|Suno meri jaan, har toofan mein mera haath pakadna,\nHum dono milkar sab jeet lenge.
+LOVE|HINGLISH|Mahal Originals|Teri ek jhalak mil jaaye toh din ban jaata hai,\nAur teri ek awaaz se dil kho jaata hai.
+LOVE|HI|महल ओरिजिनल|इश्क़ का रंग सबसे गहरा होता है,\nएक बार चढ़ जाए तो कभी नहीं उतरता।
+LOVE|HINGLISH|Dk Kalam|Dil ki har dhadkan sirf tera intezaar karti hai,\nTu aaye toh zindagi gulzaar ho jaati hai.
+LOVE|HINGLISH|Mahal Originals|Tum mere khwaabon se bhi zyada khoobsurat ho,\nYeh baat maine dil se mehsoos ki hai.
+LOVE|HI|डीके क़लम|जो सुकून तेरी आवाज़ में मिलता है,\nवो पूरी दुनिया के संगीत में भी नहीं।
+LOVE|HINGLISH|Mahal Originals|Tere bina adhoori hai meri har kahani,\nTu hi mera shuru hai aur tu hi meri nishani.
+LOVE|HINGLISH|Mahal Originals|Humari mohabbat koi ek din ka kissa nahi,\nYeh toh poori zindagi ki sabse pyaari daastaan hai.
+LOVE|HI|महल ओरिजिनल|दिल की ज़मीन पर तेरा ही नाम बोया है,\nशायद इसीलिए हर मौसम में सिर्फ़ तेरा ही ख़याल आया है।
+LOVE|HINGLISH|Dk Kalam|Sabse pyaara tohfa jo zindagi ne diya,\nWoh hai tera mere saath hona.
+LOVE|HINGLISH|Mahal Originals|Tere pyaar ne mujhe jeena sikha diya,\nMeri khaamoshi ko hansi mein badal diya.
+LOVE|HI|डीके क़लम|तुझे चाहने की कोई वजह नहीं है,\nबस ये दिल तेरे सिवा किसी और का नहीं है।
+LOVE|HINGLISH|Mahal Originals|Jab tu dekhta hai meri taraf muskura kar,\nSaari duniya ka shor tham sa jaata hai.
+LOVE|HINGLISH|Mahal Originals|Bina kisi shart ke mohabbat ki hai tujhse,\nIsliye har khushi tujhe hi samarpit hai.
+LOVE|HI|महल ओरिजिनल|तुम्हारे बिना हर त्योहार अधूरा है,\nतुम हो तो हर साधारण दिन भी ख़ास है।
+LOVE|HINGLISH|Dk Kalam|Duniya ke liye tu ek shakhs hoga,\nPar mere liye tu meri poori duniya hai.
+LOVE|HINGLISH|Mahal Originals|Teri parwaah karna meri aadat ban gayi hai,\nJaise har shaam sooraj ka dhalna.
+LOVE|HI|डीके क़लम|मोहब्बत में ज़िद नहीं, एहसास होता है,\nऔर हर एहसास में बस तेरा नाम होता है।
+LOVE|HINGLISH|Mahal Originals|Har mausam mein bas tera hi saath chahiye,\nNa dhoop ka gham ho na sardi ki fikr.
+LOVE|HINGLISH|Mahal Originals|Tu door ho kar bhi itna paas lagta hai,\nJaise dil ke har kone mein bas tu hi rehta hai.
+LOVE|HI|महल ओरिजिनल|चाँदनी रात में तेरा हाथ थामकर चलना,\nमेरी ज़िन्दगी की सबसे बड़ी ख़्वाहिश है।
+LOVE|HINGLISH|Dk Kalam|Teri khushboo mein jo sukoon hai,\nWoh kisi jannat ke baag se kam nahi.
+LOVE|HINGLISH|Mahal Originals|Aankhein band karke bhi tujhe dekh sakta hoon,\nItna gehra bas gaya hai tera aks dil mein.
+LOVE|HI|डीके क़लम|प्यार की सबसे ख़ूबसूरत बात यही है,\nकि बिना कहे भी दोनों दिल सब समझ जाते हैं।
+LOVE|HINGLISH|Mahal Originals|Meri zindagi ki sabse pyaari wajah ho tum,\nJise paakar ab kuch aur maangne ki chah nahi.
+LOVE|HINGLISH|Mahal Originals|Jitna pyaar maine tujhse kiya hai,\nUtna shayad hi koi kisi se kar paaye.
+LOVE|HI|महल ओरिजिनल|तुम मेरी दुआओं का सबसे ख़ूबसूरत जवाब हो,\nजिसे पाकर मेरी ज़िन्दगी संवर गई।
+LOVE|HINGLISH|Dk Kalam|Teri har chhoti aadat mujhe pyaari lagti hai,\nChahe tera ruthna ho ya phir se man jaana.
+LOVE|HINGLISH|Mahal Originals|Humari jodi chaand aur taaron jaisi hai,\nEk ke bina dusre ki chamak adhoori hai.
+LOVE|HI|डीके क़लम|मोहब्बत सिर्फ़ बातों में नहीं, साथ निभाने में दिखती है,\nऔर तुमने हर मोड़ पर मेरा साथ दिया।
+LOVE|HINGLISH|Mahal Originals|Har shaam tujhse milne ki umeed rehti hai,\nBas yahi chhoti si khushi mere liye kaafi hai.
+LOVE|HINGLISH|Mahal Originals|Mera dil sirf tera ghar hai jaan,\nIsmein kisi aur ko basne ki ijazat nahi.
+LOVE|HI|महल ओरिजिनल|तुम्हारे नाम से ही मेरे चेहरे पर नूर आ जाता है,\nइतनी गहरी है हमारी मोहब्बत।
+LOVE|HINGLISH|Dk Kalam|Tere sang har mushkil aasaan lagti hai,\nAur har pal ek tyohaar jaisa.
+LOVE|HINGLISH|Mahal Originals|Zindagi mein kai log mile, kai bichhad gaye,\nPar dil ne hamesha sirf tera hi intezaar kiya.
+LOVE|HI|डीके क़लम|तुझे पाकर ऐसा लगता है जैसे खुदा ने,\nमेरे हिस्से की सारी ख़ुशियाँ एक साथ दे दी हों।
+LOVE|HINGLISH|Mahal Originals|Tum meri zindagi ki woh shayari ho,\nJise har baar padhne par naya sukoon milta hai.
+LOVE|HINGLISH|Mahal Originals|Main lafzon se zyada apni wafa se pyaar dikhaunga,\nTum bas humesha mera haath thaame rehna.
+LOVE|HI|महल ओरिजिनल|दिल से निकली हर दुआ में तेरा ही नाम हो,\nबस यही मेरी मोहब्बत की पहचान हो।
+LOVE|HINGLISH|Dk Kalam|Tere saath bitaaye har pal ki keemat anmol hai,\nUnhi palon se toh meri duniya bani hai.
+LOVE|HINGLISH|Mahal Originals|Chahe saari duniya khilaaf ho jaaye,\nMera dil hamesha tera hi saath dega.
+LOVE|HI|डीके क़लम|तुम हो तो ख़ुशियाँ हैं, तुम हो तो सुकून है,\nतुम्हारे बिना ये ज़िन्दगी बिल्कुल बेरंग है।
+LOVE|HINGLISH|Mahal Originals|Ishq mein humne apna sab kuch tujhe de diya,\nAb tu hi meri jaan aur tu hi mera jahaan hai.
+LOVE|HINGLISH|Mahal Originals|Jab tum mere naam se pukarte ho,\nToh poori duniya mein bas tumhari awaaz gunjti hai.
+LOVE|HI|महल ओरिजिनल|मेरी हर सुबह तेरी मुस्कान से शुरू हो,\nऔर हर रात तेरी याद में ख़त्म हो।
+INSTA_ROYAL|HINGLISH|IG Royal|Royal vibes only. Na kisi ki copy, na kisi ka shadow.
+INSTA_ROYAL|HINGLISH|IG Royal|Classy mind, fearless soul, nawabi andaaz.
+INSTA_ROYAL|HI|IG Royal|अंदाज़ ऐसा रखो कि हर तस्वीर कहानी बन जाए।\n#RoyalLife
+INSTA_ROYAL|HINGLISH|IG Royal|Silent throne, loud results. Apna daur shuru hai.
+INSTA_ROYAL|HINGLISH|IG Royal|Khandaani grace aur modern swagger — rare combination.
+INSTA_ROYAL|HI|IG Royal|ना किसी से जलन, ना किसी की होड़।\nअपनी सल्तनत अलग है।
+INSTA_ROYAL|HINGLISH|IG Royal|Black velvet mood, golden ambition.
+INSTA_ROYAL|HINGLISH|IG Royal|Shaan se chalo, taaki duniya raasta khud chhod de.
+INSTA_ROYAL|HI|IG Royal|शाही मिज़ाज और साफ़ नियत — यही असली दौलत है।
+INSTA_ROYAL|HINGLISH|IG Royal|Keep your crown invisible and your standards unreachable.
+INSTA_ROYAL|HINGLISH|IG Royal|Naam chhota nahi, soch usse bhi badi rakhte hain.
+INSTA_ROYAL|HI|IG Royal|महफ़िलें सजाने का नहीं, महफ़िलों में छा जाने का शौक़ है।
+INSTA_ROYAL|HINGLISH|IG Royal|Born to stand out in a world full of repeats.
+INSTA_ROYAL|HINGLISH|IG Royal|Nawabon ki tarah socho, sher ki tarah jeeyo.
+INSTA_ROYAL|HI|IG Royal|ख़ामोशी में भी अलग ही शान होती है जनाब।
+INSTA_ROYAL|HINGLISH|IG Royal|Dark aesthetic. Golden legacy. #ShayariMahal
+INSTA_ROYAL|HINGLISH|IG Royal|Apni mehfil ka baadshah khud bano.
+INSTA_ROYAL|HI|IG Royal|दौलत से ज़्यादा इज़्ज़त कमाई है हमने।
+INSTA_ROYAL|HINGLISH|IG Royal|Royalty is not worn, it is carried in silence.
+INSTA_ROYAL|HINGLISH|IG Royal|Taaj sar par nahi, niyat aur kirdaar mein hona chahiye.
+INSTA_ROYAL|HI|IG Royal|सपने शाही हैं, इसलिए मेहनत भी बेमिसाल है।
+INSTA_ROYAL|HINGLISH|IG Royal|Pure heart. Royal bloodline energy.
+INSTA_ROYAL|HINGLISH|IG Royal|Jahan bheed khatam hoti hai, wahin mera frame start hota hai.
+INSTA_ROYAL|HI|IG Royal|सबकी नक़ल आसान है, मगर हमारी पहचान अलग है।
+INSTA_ROYAL|HINGLISH|IG Royal|Midnight black, antique gold, timeless vibe.
+INSTA_ROYAL|HINGLISH|IG Royal|Shahi log complaints nahi karte, game badal dete hain.
+INSTA_ROYAL|HI|IG Royal|चेहरे पर शांति और इरादों में आग। #RoyalVibe
+INSTA_ROYAL|HINGLISH|IG Royal|Luxury is peace of mind and loyal company.
+INSTA_ROYAL|HINGLISH|IG Royal|Apna level itna upar rakho ki shor sunai na de.
+INSTA_ROYAL|HI|IG Royal|नाम नहीं, हमारा किरदार सबसे आगे चलता है।
+INSTA_ROYAL|HINGLISH|IG Royal|Elegance is my reply to every doubt.
+INSTA_ROYAL|HINGLISH|IG Royal|Humari tasveer hi kaafi hai haalat samjhane ke liye.
+INSTA_ROYAL|HI|IG Royal|नवाबों वाली सादगी और बादशाहों वाला हौसला।
+INSTA_ROYAL|HINGLISH|IG Royal|Focused like a monarch, calm like the ocean.
+INSTA_ROYAL|HINGLISH|IG Royal|Kisi ke permission se nahi, apni shaan se chamakte hain.
+INSTA_ROYAL|HI|IG Royal|ज़माना देखेगा जब हमारी बारी आएगी।
+INSTA_ROYAL|HINGLISH|IG Royal|Legacy over likes. Respect over attention.
+INSTA_ROYAL|HINGLISH|IG Royal|Khamoshi se kaam karo, chamak khud bol uthegi.
+INSTA_ROYAL|HI|IG Royal|ताज की चमक से ज़्यादा तेज़ हमारा हौसला है।
+INSTA_ROYAL|HINGLISH|IG Royal|Velvet nights, diamond goals.
+INSTA_ROYAL|HINGLISH|IG Royal|Apni qismat khud likhne ka hunar rakhte hain.
+INSTA_ROYAL|HI|IG Royal|हमारा रुतबा वक़्त के साथ नहीं घटता।
+INSTA_ROYAL|HINGLISH|IG Royal|Self-made king mindset. Zero shortcuts.
+INSTA_ROYAL|HINGLISH|IG Royal|Har frame mein shaan, har lafz mein wazan.
+INSTA_ROYAL|HI|IG Royal|दिलों पर राज करना हमारा शाही अंदाज़ है।
+INSTA_ROYAL|HINGLISH|IG Royal|Quiet luxury. Unmatched aura.
+INSTA_ROYAL|HINGLISH|IG Royal|Duniya kya kahegi, isse mera level tay nahi hota.
+INSTA_ROYAL|HI|IG Royal|शाही सोच के साथ हर दिन एक नई जीत।
+INSTA_ROYAL|HINGLISH|IG Royal|Golden soul in a black-and-white world.
+INSTA_ROYAL|HINGLISH|IG Royal|Mehnat se bana hai yeh takht, kisi ki meherbani se nahi.
+INSTA_ROYAL|HI|IG Royal|जो दिल से अमीर है, वही असली राजा है।
+INSTA_ROYAL|HINGLISH|IG Royal|No crown needed when the aura speaks first.
+INSTA_ROYAL|HINGLISH|IG Royal|Unapologetically royal, eternally humble.
+INSTA_ROYAL|HI|IG Royal|एक ही पहचान — अलग अंदाज़ और सच्चा दिल।
+INSTA_ROYAL|HINGLISH|IG Royal|Timeless vibe. Rare presence.
+INSTA_ROYAL|HINGLISH|IG Royal|Apni kahani khud shahi andaaz mein likho.
+INSTA_ROYAL|HI|IG Royal|ज़िन्दगी को हमेशा रॉयल अंदाज़ में जियो।
+INSTA_ROYAL|HINGLISH|IG Royal|Storm outside, throne inside.
+INSTA_ROYAL|HINGLISH|IG Royal|Har kisi ki samajh mein nahi aata mera standard.
+INSTA_ROYAL|HI|IG Royal|शोर मचाने वाले सिर्फ़ भीड़ बढ़ाते हैं, बादशाह ख़ामोश रहते हैं।
+INSTA_ROYAL|HINGLISH|IG Royal|Crafted in patience, crowned in victory.
+INSTA_ROYAL|HINGLISH|IG Royal|Sone jaisa kirdaar aur sheeshe jaisa saaf dil.
+INSTA_ROYAL|HI|IG Royal|नज़रिया शाही हो तो हर सफ़र शानदार होता है।
+INSTA_ROYAL|HINGLISH|IG Royal|Mainstream se door, apni alag duniya.
+INSTA_ROYAL|HINGLISH|IG Royal|Respect earned silently lasts forever.
+INSTA_ROYAL|HI|IG Royal|हमारा स्टाइल हमारी शख़्सियत का आईना है।
+INSTA_ROYAL|HINGLISH|IG Royal|Not loud, just legendary.
+INSTA_ROYAL|HINGLISH|IG Royal|Shahi qalam se likhi hai apni zindagi.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Main badla nahi, bas upgrade ho gaya hoon.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Talk less, shock more. #AttitudeVibe
+INSTA_ATTITUDE|HI|IG Attitude|हमसे जलना आसान है, हमारी बराबरी मुश्किल।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Too busy building my vibe to care about rumors.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Mera silence sabse dangerous reply hota hai.
+INSTA_ATTITUDE|HI|IG Attitude|नाम याद रखना, वक़्त बदलने वाला है।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Sweet to those who deserve it, savage to the rest.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Meri life, mere rules — deal with it.
+INSTA_ATTITUDE|HI|IG Attitude|ज़िन्दगी छोटी है, इसे अपने अंदाज़ में जियो।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Confidence level: selfie with no filter.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Chhota circle, bada vision. No fake energy.
+INSTA_ATTITUDE|HI|IG Attitude|जो पीछे बात करते हैं, वो हमेशा पीछे ही रहते हैं।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|I am not second choice. Ever.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Dushman bhi mera status roz check karte hain.
+INSTA_ATTITUDE|HI|IG Attitude|अपनी क़ीमत जानो, हर किसी के लिए सस्ते मत बनो।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|My vibe attracts my tribe, filters out the fake.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Apni zidd se har mushkil hara deta hoon.
+INSTA_ATTITUDE|HI|IG Attitude|शेर अपनी चाल से पहचाना जाता है, शोर से नहीं।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Stay humble, hustle savage.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Logon ki expectations se mujhe farq nahi padta.
+INSTA_ATTITUDE|HI|IG Attitude|सीधे हैं हम पर कमज़ोर मत समझना।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Energy never lies — distance yourself from drama.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Mera swagger copy kar loge, mera dimaag kahan se laoge?
+INSTA_ATTITUDE|HI|IG Attitude|हम वो नहीं जो वक़्त के आगे झुक जाएँ।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Underestimate me. That'll be fun.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Apna mood off karne ki power kisi ko nahi di.
+INSTA_ATTITUDE|HI|IG Attitude|वक़्त के साथ ख़ुद को इतना मज़बूत बना लो कि कोई हिला न सके।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Class with a hint of fire.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Sunne walon ko bura lage toh sach kaisa.
+INSTA_ATTITUDE|HI|IG Attitude|मेरे स्टाइल से नहीं, मेरी सोच से जलती है दुनिया।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|No explanation needed. My aura says it all.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Apni race mein khud hi first aana hai.
+INSTA_ATTITUDE|HI|IG Attitude|चुप हूँ तो इसे मेरी हार मत समझना।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Be a lion in a room full of echoes.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Har kisi ke layak nahi hoon main — thank God.
+INSTA_ATTITUDE|HI|IG Attitude|ख़ुद पर भरोसा है, यही मेरा सबसे बड़ा हथियार है।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Cold reply to fake apologies.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Jitni zyada jalan, utni badi meri pehchaan.
+INSTA_ATTITUDE|HI|IG Attitude|अपनी दुनिया ख़ुद बसाओ, दूसरों की भीड़ छोड़ो।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Haters talk, winners walk.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Aukaat se badi baatein mujhe pasand nahi.
+INSTA_ATTITUDE|HI|IG Attitude|एक दिन सब कहेंगे — ये बंदा अलग ही लेवल का था।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Built my peace after surviving my storms.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Nafrat karne walon ko bhi salam, motivation wahi dete hain.
+INSTA_ATTITUDE|HI|IG Attitude|जो मेरे साथ है, उसके लिए सब कुछ। जो ख़िलाफ़ है, उसके लिए ख़ामोशी।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|High standards, low tolerance for lies.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Mera look simple hai par mindset lethal.
+INSTA_ATTITUDE|HI|IG Attitude|फ़ालतू लोगों से दूरी, अपने काम से यारी।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Don't confuse my kindness with weakness.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Main sabko reply nahi deta, bas kaam se jawab deta hoon.
+INSTA_ATTITUDE|HI|IG Attitude|ज़िद है कुछ बड़ा करने की, इसलिए रुकना मना है।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Fearless mind. Unstoppable streak.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Jahan respect nahi, wahan main nahi.
+INSTA_ATTITUDE|HI|IG Attitude|चेहरे पर मुस्कान, और दिल में तूफ़ान।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Different breed. Same hustle every day.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Tum status dekho, hum itihaas likhte hain.
+INSTA_ATTITUDE|HI|IG Attitude|हार मानने वालों की लिस्ट में मेरा नाम नहीं।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Not here to fit in, born to lead.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Apni khushi apni zimmedari hai.
+INSTA_ATTITUDE|HI|IG Attitude|सबको ख़ुश करने का ठेका नहीं लिया हमने।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Silence speaks louder than anger.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Mera waqt aayega nahi — chal kar aa raha hai.
+INSTA_ATTITUDE|HI|IG Attitude|जो खोया उसका ग़म नहीं, जो बनाएँगे वो लाजवाब होगा।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Zero drama. Hundred percent focus.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Apna attitude hamesha apne control mein rakho.
+INSTA_ATTITUDE|HI|IG Attitude|वक़्त पर काम आने वाला ही अपना होता है।
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Self-respect is my loudest flex.
+INSTA_ATTITUDE|HINGLISH|IG Attitude|Legend mindset. Everyday grind.
+ZINDAGI|HINGLISH|Mahal Originals|Zindagi sirf saanson ka silsila nahi,\nHar subah nayi umeed ke saath uthna bhi zindagi hai.
+ZINDAGI|HINGLISH|Dk Kalam|Gir kar sambhal jaana hi asli taakat hai,\nHar andheri raat ke baad savera zaroor aata hai.
+ZINDAGI|HI|डीके क़लम|ज़िन्दगी उन लोगों की बदलती है,\nजो वक़्त के साथ ख़ुद को सुधारने की हिम्मत रखते हैं।
+ZINDAGI|HINGLISH|Mahal Originals|Har insaan apni kahani mein ek jung lad raha hai,\nIsliye sabse narmi aur izzat se pesh aao.
+ZINDAGI|HINGLISH|Mahal Originals|Waqt sabse bada ustaad hai,\nJo sabak kitaabein nahi sikha sakti, woh waqt sikha deta hai.
+ZINDAGI|HI|महल ओरिजिनल|मेहनत कभी बेकार नहीं जाती,\nबस फल मिलने में थोड़ा सब्र ज़रूरी है।
+ZINDAGI|HINGLISH|Dk Kalam|Kal kya hoga yeh soch kar aaj kharab mat karo,\nHar pal ko dil se jeena seekho.
+ZINDAGI|HINGLISH|Mahal Originals|Safar kitna bhi lamba kyun na ho,\nPehla kadam hi manzil ki shuruaat hota hai.
+ZINDAGI|HI|डीके क़लम|मुश्किलें तो ज़िन्दगी का हिस्सा हैं,\nजो इनसे घबराता नहीं वही आगे बढ़ता है।
+ZINDAGI|HINGLISH|Mahal Originals|Chhoti chhoti khushiyon mein badi raahat milti hai,\nBade shor mein aksar sukoon kho jaata hai.
+ZINDAGI|HINGLISH|Mahal Originals|Jo log tumhein neecha dikhate hain,\nWahi tumhari tarakki ke sabse bade gawaah banenge.
+ZINDAGI|HI|महल ओरिजिनल|क़दम धीरे हों मगर लगातार होने चाहिए,\nजीत एक दिन ज़रूर आपके क़दम चूमती है।
+ZINDAGI|HINGLISH|Dk Kalam|Apne maazi ko sabak banao, bojh nahi,\nTabhi aage ka raasta roshan hoga.
+ZINDAGI|HINGLISH|Mahal Originals|Rishton ki keemat waqt aane par samajh aati hai,\nIsliye apnon ki qadar aaj hi karo.
+ZINDAGI|HI|डीके क़लम|हर असफलता एक नया अनुभव देती है,\nबस हार मानकर रुकना मत।
+ZINDAGI|HINGLISH|Mahal Originals|Zindagi mein jitni sadgi hogi,\nUtni hi gehri shaanti mehsoos hogi.
+ZINDAGI|HINGLISH|Mahal Originals|Logon ke taanon ko patthar nahi,\nApni kamyaabi ki seedhi bana lo.
+ZINDAGI|HI|महल ओरिजिनल|जिस दिन तुम ख़ुद को समझ लोगे,\nउस दिन आधी दुनिया की उलझनें ख़त्म हो जाएँगी।
+ZINDAGI|HINGLISH|Dk Kalam|Khwaab bade dekho aur neend chhoti rakho,\nTaaki mehnat se unhein poora kar sako.
+ZINDAGI|HINGLISH|Mahal Originals|Kisi ke bure waqt par hansna mat,\nKyunki waqt ka pahiya sabke liye ghoomta hai.
+ZINDAGI|HI|डीके क़लम|अच्छा इंसान बनने में कुछ ख़र्च नहीं होता,\nमगर इसकी क़ीमत अनमोल होती है।
+ZINDAGI|HINGLISH|Mahal Originals|Har subah ek nayi kitab ka khaali panna hoti hai,\nUspar achhe kaam likhna tumhare haath mein hai.
+ZINDAGI|HINGLISH|Mahal Originals|Jab rasta mushkil lage toh samajh lena,\nTum sahi manzil ki taraf badh rahe ho.
+ZINDAGI|HI|महल ओरिजिनल|धूप के बिना छाँव की क़ीमत नहीं समझ आती,\nवैसे ही दुख के बिना सुख की पहचान नहीं होती।
+ZINDAGI|HINGLISH|Dk Kalam|Bharosa khud par rakho toh raaste khud ban jaate hain,\nDoosron ke sahare manzil door hi rehti hai.
+ZINDAGI|HINGLISH|Mahal Originals|Jitna zyada seekhoge utna hi aage badhoge,\nSeekhne ki koi umr nahi hoti.
+ZINDAGI|HI|डीके क़लम|ज़िन्दगी का असली मज़ा तो खुद पर काम करने में है,\nदूसरों से तुलना सिर्फ़ उदासी देती है।
+ZINDAGI|HINGLISH|Mahal Originals|Sabr ka phal meetha hota hai,\nBas uske peeche sacchi lagan honi chahiye.
+ZINDAGI|HINGLISH|Mahal Originals|Galti karna insaan ki fitrat hai,\nPar usse seekh kar sudharna samajhdaari hai.
+ZINDAGI|HI|महल ओरिजिनल|जो आज तुम्हें अकेला छोड़ गए हैं,\nकल तुम्हारी कामयाबी देखकर लौटने को तरसेंगे।
+ZINDAGI|HINGLISH|Dk Kalam|Duniya mein sabse badi jeet apnon ke chehre ki muskaan hai,\nBaaki sab toh bas dikhawa hai.
+ZINDAGI|HINGLISH|Mahal Originals|Andhera chahe kitna bhi gehra kyun na ho,\nEk chhota sa deepak use hara sakta hai.
+ZINDAGI|HI|डीके क़लम|हौसला मत हार ऐ मुसाफ़िर,\nअक्सर आख़िरी चाबी ही ताला खोलती है।
+ZINDAGI|HINGLISH|Mahal Originals|Apni zubaan ko hamesha meetha aur dil ko saaf rakho,\nDuniya khud tumhari qadar karegi.
+ZINDAGI|HINGLISH|Mahal Originals|Jis kaam mein sukoon mile wahi karo,\nShor se bhari kamyaabi bhi khali lagti hai.
+ZINDAGI|HI|महल ओरिजिनल|वक़्त पर काम करना ही सबसे बड़ा हुनर है,\nआज का टाला काम कल का बोझ बनता है।
+ZINDAGI|HINGLISH|Dk Kalam|Har kisi ko khush rakhna namumkin hai,\nPehle apni aatma ko khush rakhna seekho.
+ZINDAGI|HINGLISH|Mahal Originals|Mushkil waqt hi asli doston ki pehchaan karata hai,\nKhushiyon mein toh sab saath khade hote hain.
+ZINDAGI|HI|डीके क़लम|ज़िन्दगी को बोझ नहीं, एक तोहफ़ा समझो,\nहर दिन कुछ नया सीखने का मौक़ा देती है।
+ZINDAGI|HINGLISH|Mahal Originals|Kamyaabi ki chaabi mehnat aur imaandaari mein chhupi hai,\nIske liye koi shortcut nahi hota.
+ZINDAGI|HINGLISH|Mahal Originals|Jo beeta use maaf kar do,\nJo aa raha hai uska muskurakar swagat karo.
+ZINDAGI|HI|महल ओरिजिनल|सपने वो नहीं जो सोते हुए आएँ,\nसपने वो हैं जो आपको सोने न दें।
+ZINDAGI|HINGLISH|Dk Kalam|Sach bolne wala akela zaroor pad sakta hai,\nMagar woh raat ko sukoon se sota hai.
+ZINDAGI|HINGLISH|Mahal Originals|Aage badhne ke liye peeche ke darwaaze band karne padte hain,\nJo khatam ho chuka use jaane do.
+ZINDAGI|HI|डीके क़लम|ख़ुद से प्यार करना सीखो,\nक्योंकि सबसे लंबा साथ तुम्हारा ख़ुद से ही है।
+ZINDAGI|HINGLISH|Mahal Originals|Paise se aaraam khareeda ja sakta hai,\nSukoon toh sirf achhe vicharon se milta hai.
+ZINDAGI|HINGLISH|Mahal Originals|Chhote kadam bhi badi manzil tak le jaate hain,\nBas himmat mat haarna.
+ZINDAGI|HI|महल ओरिजिनल|हर दिन एक नई शुरुआत है,\nकल की हार को आज पर हावी मत होने दो।
+ZINDAGI|HINGLISH|Dk Kalam|Rishta mazboot tabhi hota hai jab dono taraf se mehnat ho,\nEk taraf se sirf thakaan milti hai.
+ZINDAGI|HINGLISH|Mahal Originals|Zindagi mein badlaav se mat daro,\nBadlaav hi behtar kal ki nishani hai.
+ZINDAGI|HI|डीके क़लम|अपनी मुस्कान कभी मत खोना,\nये हर मुश्किल में तुम्हारी सबसे बड़ी ताक़त है।
+ZINDAGI|HINGLISH|Mahal Originals|Jo insaan khud ki galti maan leta hai,\nWoh hamesha dusron se aage nikal jaata hai.
+ZINDAGI|HINGLISH|Mahal Originals|Mehnat itni khamoshi se karo ki,\nTumhari kamyaabi poori duniya mein shor macha de.
+ZINDAGI|HI|महल ओरिजिनल|दिल बड़ा रखो और उम्मीदें साफ़,\nज़िन्दगी ख़ुद-ब-ख़ुद ख़ूबसूरत हो जाएगी।
+ZINDAGI|HINGLISH|Dk Kalam|Kisi ke kaam aana sabse bada punya hai,\nYeh khushi kisi daulat mein nahi milti.
+ZINDAGI|HINGLISH|Mahal Originals|Apne sapno par kisi ko shaq mat karne do,\nKyunki unhein poora tumhe hi karna hai.
+ZINDAGI|HI|डीके क़लम|हार तभी होती है जब तुम मान लेते हो,\nकोशिश करते रहने वाले हमेशा जीतते हैं।
+ZINDAGI|HINGLISH|Mahal Originals|Zindagi ki asli khoobsurati mil-baant kar jeene mein hai,\nAkele sab kuch paakar bhi man khali rehta hai.
+ZINDAGI|HINGLISH|Mahal Originals|Har toofan humesha ke liye nahi aata,\nKuch toofan raasta saaf karne ke liye bhi aate hain.
+ZINDAGI|HI|महल ओरिजिनल|माँ-बाप की दुआ सबसे बड़ी दौलत है,\nजिसके पास ये है उसे किसी चीज़ की कमी नहीं।
+ZINDAGI|HINGLISH|Dk Kalam|Behtar insaan banna sabse badi kamyaabi hai,\nBaaki sab toh waqt ke saath badalta rehta hai.
+ZINDAGI|HINGLISH|Mahal Originals|Jahan umeed zinda ho wahan raaste khud nikal aate hain,\nBas bharosa mat chhodna.
+ZINDAGI|HI|डीके क़लम|जो वक़्त की क़दर करता है,\nवक़्त भी उसी की क़दर करता है।
+ZINDAGI|HINGLISH|Mahal Originals|Chup rehna aksar behas jeetne se behtar hota hai,\nApni urja sahi jagah lagao.
+ZINDAGI|HINGLISH|Mahal Originals|Guzre hue pal wapas nahi aate,\nIsliye aaj jo paas hai usse gale lagao.
+ZINDAGI|HI|महल ओरिजिनल|ज़िन्दगी छोटी है मगर ख़ूबसूरत बहुत है,\nबस नज़रिया अच्छा होना चाहिए।
+ZINDAGI|HINGLISH|Dk Kalam|Aasmaan ko chhoone ka junoon rakho,\nPar pair hamesha zameen par rakho.
+ZINDAGI|HINGLISH|Mahal Originals|Aaj ki mehnat kal ki shaan hai,\nYehi asli zindagi ka gyaan hai.
+TWO_LINE|HINGLISH|Two-Line Status|Yaadein aaj bhi zinda hain,\nBas milne ki wajah kho gayi hai.
+TWO_LINE|HINGLISH|Two-Line Status|Khamosh rehna meri aadat nahi,\nBas ab kisi ko safai dene ka mann nahi.
+TWO_LINE|HI|Two-Line Status|वक़्त ने बदल दिया सब कुछ,\nवरना हम भी कभी बेफ़िक्र हुआ करते थे।
+TWO_LINE|HINGLISH|Two-Line Status|Dil lagaya tha toh dard bhi saha,\nMohabbat sachi thi isiliye chup raha.
+TWO_LINE|HINGLISH|Two-Line Status|Humara naam hi kaafi hai,\nBaaki duniya toh sirf charcha karti hai.
+TWO_LINE|HI|Two-Line Status|हम टूटकर भी मुस्कुराना जानते हैं,\nज़ख़्मों को छुपाना जानते हैं।
+TWO_LINE|HINGLISH|Two-Line Status|Jitna sabr rakha hai,\nUtna hi bada inteqaam waqt lega.
+TWO_LINE|HINGLISH|Two-Line Status|Sabse alag hain hum,\nIsliye bheed mein nazar nahi aate.
+TWO_LINE|HI|Two-Line Status|जो अपना था वही पराया निकला,\nबस यही एक सबक़ काफ़ी है।
+TWO_LINE|HINGLISH|Two-Line Status|Ab neend nahi aati,\nShayad sapne bhi naraz ho gaye hain.
+TWO_LINE|HINGLISH|Two-Line Status|Pyaar kam nahi hua tha,\nBas bharosa toot gaya tha.
+TWO_LINE|HI|Two-Line Status|क़दर करना सीखो,\nहम बार बार नहीं मिलते।
+TWO_LINE|HINGLISH|Two-Line Status|Dard badhta raha aur main likhta raha,\nHar aansoo ek shayari ban gaya.
+TWO_LINE|HINGLISH|Two-Line Status|Chup chaap jeete hain,\nAur sab kuch dekhte rehte hain.
+TWO_LINE|HI|Two-Line Status|अकेले चलना भी एक कला है,\nजो सबको नहीं आती।
+TWO_LINE|HINGLISH|Two-Line Status|Woh jaate jaate hansi le gaye,\nAur yaadein chhod gaye.
+TWO_LINE|HINGLISH|Two-Line Status|Royal khoon nahi, royal iraade hain,\nHumare kaam sabse alag hote hain.
+TWO_LINE|HI|Two-Line Status|मोहब्बत की सज़ा कुछ यूँ मिली,\nदिल हमारा टूटा और चुप हम ही रहे।
+TWO_LINE|HINGLISH|Two-Line Status|Har muskaan sach nahi hoti,\nKuch sirf dard chhupane ke liye hoti hain.
+TWO_LINE|HINGLISH|Two-Line Status|Jinko paane ki dua ki thi,\nUnhi ko bhulane ki koshish chal rahi hai.
+TWO_LINE|HI|Two-Line Status|ख़ुद पर भरोसा रखो,\nज़माना अपने आप झुक जाएगा।
+TWO_LINE|HINGLISH|Two-Line Status|Dil saaf tha mera,\nLogon ne faayda utha liya.
+TWO_LINE|HINGLISH|Two-Line Status|Ab shikayat kis se karein,\nGalti toh humare bharose ki thi.
+TWO_LINE|HI|Two-Line Status|कुछ लोग सिर्फ़ यादों में अच्छे लगते हैं,\nज़िन्दगी में नहीं।
+TWO_LINE|HINGLISH|Two-Line Status|Samundar se zyada gehri hai meri chup,\nJo samjhe wahi apna.
+TWO_LINE|HINGLISH|Two-Line Status|Tere bina adhoora hoon,\nPar toot kar bhi khada hoon.
+TWO_LINE|HI|Two-Line Status|हमारा अंदाज़ ही हमारा ताज है,\nइसे कोई नहीं छीन सकता।
+TWO_LINE|HINGLISH|Two-Line Status|Raat jaanti hai mere raaz,\nDin mein toh sab muskaan dekhte hain.
+TWO_LINE|HINGLISH|Two-Line Status|Dooriyan zaroori thi shayad,\nTabhi toh asli wajah dikhi.
+TWO_LINE|HI|Two-Line Status|जो दिल में हो वो ज़ुबान पर हो,\nयही हमारी पहचान है।
+TWO_LINE|HINGLISH|Two-Line Status|Bina kahe samajh le jo,\nWahi sabse kareeb hota hai.
+TWO_LINE|HINGLISH|Two-Line Status|Baatein kam, kaam zyada,\nYehi hai mera asool.
+TWO_LINE|HI|Two-Line Status|आँसू तो सूख गए हैं,\nबस दर्द अब भी हरा है।
+TWO_LINE|HINGLISH|Two-Line Status|Khwaab toote hain par himmat nahi,\nAbhi kahani baaki hai.
+TWO_LINE|HINGLISH|Two-Line Status|Bheed mein kho gaya woh,\nJo kabhi sirf mera tha.
+TWO_LINE|HI|Two-Line Status|जिस दिन बदलेंगे,\nउस दिन लोग पहचान भी नहीं पाएँगे।
+TWO_LINE|HINGLISH|Two-Line Status|Sabar rakho, sab theek hoga,\nWaqt sabka aata hai.
+TWO_LINE|HINGLISH|Two-Line Status|Izzat dena aadat hai,\nJhukna humari fitrat nahi.
+TWO_LINE|HI|Two-Line Status|दिल के दर्द की कोई दवा नहीं,\nबस वक़्त थोड़ा सुकून देता है।
+TWO_LINE|HINGLISH|Two-Line Status|Ab kisi se umeed nahi,\nIsliye dukh bhi kam hai.
+TWO_LINE|HINGLISH|Two-Line Status|Aaj bhi teri yaad aati hai,\nBas ab bataya nahi jaata.
+TWO_LINE|HI|Two-Line Status|नाम से नहीं, काम से जाने जाते हैं हम।\n#RoyalStatus
+TWO_LINE|HINGLISH|Two-Line Status|Shaan se jeeyo,\nHar pal ek naya mauka hai.
+TWO_LINE|HINGLISH|Two-Line Status|Jo jaana chaahe use rokna mat,\nApne kabhi door nahi jaate.
+TWO_LINE|HI|Two-Line Status|दिल से निकली दुआ कभी ख़ाली नहीं जाती।
+TWO_LINE|HINGLISH|Two-Line Status|Mera attitude meri pehchaan hai,\nShikayat karne wale door rahein.
+TWO_LINE|HINGLISH|Two-Line Status|Mohabbat sabse khoobsurat dard hai,\nJisne chaha usne mehsoos kiya.
+TWO_LINE|HI|Two-Line Status|ख़ामोशी सबसे बड़ा जवाब है।
+TWO_LINE|HINGLISH|Two-Line Status|Chhoti baatein chhod do,\nBade sapne tumhara intezaar kar rahe hain.
+TWO_LINE|HINGLISH|Two-Line Status|Aansuon ne likhi hai meri kahani,\nJo sirf dil wale padh sakte hain.
+TWO_LINE|HI|Two-Line Status|अंदाज़ ऐसा रखो कि हर नज़र ठहर जाए।
+TWO_LINE|HINGLISH|Two-Line Status|Wafa karne wale kam hain,\nMagar unki keemat sabse zyada hai.
+TWO_LINE|HINGLISH|Two-Line Status|Akele rehna seekh liya,\nAb kisi ka dar nahi raha.
+TWO_LINE|HI|Two-Line Status|जो बीत गया उसे भूलो, आज कुछ नया लिखो।
+TWO_LINE|HINGLISH|Two-Line Status|Badshah banne ke liye dil bada rakho,\nBaaki sab khud ban jaayega.
+TWO_LINE|HINGLISH|Two-Line Status|Meri muskaan sabse bada jawab hai,\nJalne walon ke liye.
+TWO_LINE|HI|Two-Line Status|सच्चे रिश्ते हमेशा ख़ामोशी से निभाए जाते हैं।
+TWO_LINE|HINGLISH|Two-Line Status|Dil toota hai par iraade mazboot hain,\nHum phir se uthenge.
+TWO_LINE|HINGLISH|Two-Line Status|Teri yaad ka asar aaj bhi hai,\nChahe baat nahi hoti.
+TWO_LINE|HI|Two-Line Status|वक़्त के साथ सब बदल जाते हैं,\nबस यादें वहीं ठहर जाती हैं।
+TWO_LINE|HINGLISH|Two-Line Status|Royal soch aur sacha dil,\nDuniya jeetne ke liye kaafi hai.

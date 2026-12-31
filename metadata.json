@@ -1,0 +1,6 @@
+{
+  "name": "Shayari Mahal",
+  "description": "Royal dark-mode Broken Heart, Attitude, Sad & Instagram Shayari app with offline library, ambient music, daily notifications, home widget, and card studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

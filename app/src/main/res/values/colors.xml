@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_void">#0B0A0F</color>
+    <color name="velvet_charcoal">#15121B</color>
+    <color name="antique_gold">#DFB858</color>
+    <color name="crimson_heart">#C93B52</color>
+    <color name="warm_ivory">#F6F0E4</color>
+    <color name="muted_parchment">#B2A699</color>
+    <color name="widget_border_gold">#5A4824</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

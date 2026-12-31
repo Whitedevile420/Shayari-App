@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShayariMahal" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/obsidian_void</item>
+        <item name="android:colorBackground">@color/obsidian_void</item>
+        <item name="android:statusBarColor">@color/obsidian_void</item>
+        <item name="android:navigationBarColor">@color/obsidian_void</item>
+    </style>
+    <style name="Theme.MyApplication" parent="Theme.ShayariMahal" />
+</resources>
