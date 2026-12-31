@@ -76,20 +76,40 @@ jobs:
             gradle assembleDebug --no-daemon --stacktrace -Dorg.gradle.jvmargs="-Xmx3g -Dfile.encoding=UTF-8"
           fi
 
-      - name: Verify APK Output
+      - name: Prepare Installable ShayariMahal.apk
         run: |
-          ls -lh app/build/outputs/apk/debug/
+          APK_PATH=$(ls app/build/outputs/apk/debug/*.apk | head -n 1)
+          cp "$APK_PATH" ShayariMahal.apk
+          ls -lh ShayariMahal.apk
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: ShayariMahal-APK
-          path: app/build/outputs/apk/debug/*.apk
+          path: ShayariMahal.apk
           if-no-files-found: error
 
-      - name: Publish GitHub Release on Tag Push
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Publish Direct Download Release (Every Push)
         uses: softprops/action-gh-release@v2
         with:
-          files: app/build/outputs/apk/debug/*.apk
-          generate_release_notes: true
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'latest' }}
+          name: Shayari Mahal APK (Build #${{ github.run_number }})
+          body: |
+            ## 👑 Shayari Mahal — Direct Android APK Download
+            **Developer:** Dk Enterprisess Coder Dk
+
+            1. Neeche **Assets** mein **`ShayariMahal.apk`** par tap karke download karein.
+            2. Download complete hone par APK open karke **Install / Update** karein.
+            3. Har naya update same signing key se build hota hai, isliye purana app uninstall karne ki zaroorat nahi hai.
+          files: ShayariMahal.apk
+          make_latest: 'true'
+
+      - name: Write Direct Download Link to Summary
+        run: |
+          TAG="${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || 'latest' }}"
+          DL_URL="https://github.com/${{ github.repository }}/releases/download/${TAG}/ShayariMahal.apk"
+          echo "### 👑 Shayari Mahal APK Ready!" >> $GITHUB_STEP_SUMMARY
+          echo "**Direct APK Download Link:** [Download ShayariMahal.apk](${DL_URL})" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "Phone mein browser se open karein, download karein, aur seedha **Install / Update** karein." >> $GITHUB_STEP_SUMMARY
+
