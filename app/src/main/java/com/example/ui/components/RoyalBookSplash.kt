@@ -225,7 +225,7 @@ fun RoyalBookOpeningSplash(
                     )
                 }
                 Text(
-                    text = "1000+ Shayari ka Shahi Bhandar\n$devName",
+                    text = "1100+ Shayari & Quotes Ka Shahi Bhandar\n$devName",
                     fontFamily = CinzelFontFamily,
                     fontSize = 10.sp,
                     lineHeight = 16.sp,
@@ -387,7 +387,7 @@ fun RoyalBookOpeningSplash(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "Royal Edition • 1000+ Shayari",
+                        text = "Royal Edition • 1100+ Shayari & Quotes",
                         fontFamily = PlayfairDisplayFontFamily,
                         fontSize = 15.sp,
                         fontStyle = FontStyle.Italic,
@@ -396,7 +396,7 @@ fun RoyalBookOpeningSplash(
                     )
                     Spacer(modifier = Modifier.height(10.dp))
                     Text(
-                        text = "Broken Heart  •  Attitude  •  Royal  •  Sad",
+                        text = "Broken Heart • Attitude • Royal • Motivational",
                         fontFamily = CinzelFontFamily,
                         fontSize = 9.5.sp,
                         letterSpacing = 1.1.sp,

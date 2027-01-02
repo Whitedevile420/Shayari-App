@@ -844,3 +844,103 @@ TWO_LINE|HINGLISH|Two-Line Status|Dil toota hai par iraade mazboot hain,\nHum ph
 TWO_LINE|HINGLISH|Two-Line Status|Teri yaad ka asar aaj bhi hai,\nChahe baat nahi hoti.
 TWO_LINE|HI|Two-Line Status|वक़्त के साथ सब बदल जाते हैं,\nबस यादें वहीं ठहर जाती हैं।
 TWO_LINE|HINGLISH|Two-Line Status|Royal soch aur sacha dil,\nDuniya jeetne ke liye kaafi hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Haar toh ek mod hai, manzil nahi,\nJo chalte rehte hain, wahi itihaas likhte hain.
+MOTIVATIONAL|HI|डीके क़लम|मंज़िल उन्हीं को मिलती है जिनके सपनों में जान होती है,\nपंखों से कुछ नहीं होता, हौसलों से उड़ान होती है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Jab tak khud par bharosa na ho,\nTab tak duniya bhi aapki kaabiliyat nahi dekhti.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Sapne woh nahi jo sote waqt aayein,\nSapne woh hain jo aapko mehnat ke liye jaga dein.
+MOTIVATIONAL|HI|महल ओरिजिनल|रुकना मत ऐ मुसाफ़िर, चाहे राहें कितनी भी कठिन हों,\nहर अंधेरी रात के बाद नया सवेरा ज़रूर होता है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Kismat ko dosh dena chhod do,\nApni mehnat se apna naseeb khud likho.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Chhote kadam bhi ek din bada safar poora karte hain,\nBas lagatar chalte rehna zaroori hai.
+MOTIVATIONAL|HI|डीके क़लम|जो अपने क़दमों की काबिलियत पर विश्वास रखते हैं,\nअक्सर वही मंज़िल पर पहुँचते हैं।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Jo log aaj tumhare sapnon par hans rahe hain,\nKal wahi tumhari kamyaabi par taali bajayenge.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Waqt kam hai par irade bade hain,\nMushkilein bhi humari himmat ke aage chhoti hain.
+MOTIVATIONAL|HI|महल ओरिजिनल|सफलता एक दिन में नहीं मिलती,\nमगर एक दिन ज़रूर मिलती है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Khamoshi se apni mehnat jaari rakho,\nKamyaabi ka shor poori duniya khud sunegi.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Gir kar uthna hi sabse badi jeet hoti hai,\nChot insaan ko aur zyada mazboot banati hai.
+MOTIVATIONAL|HI|डीके क़लम|मुश्किल वक्त इंसान को तोड़ने नहीं,\nउसे निखारने और मज़बूत बनाने आता है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Darr ke aage hi jeet hai sahib,\nJo darr gaya woh wahin ruk gaya.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Har subah ek naya mauka lekar aati hai,\nKal ki haar bhula kar aaj phir se koshish karo.
+MOTIVATIONAL|HI|महल ओरिजिनल|ख़ुद को इतना क़ाबिल बना लो,\nकि लोग तुम्हारा नाम गर्व से लें।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Bada socho, seedha chalo aur lagataar seekhte raho,\nKamyaabi tumhare peeche khud chal kar aayegi.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Aaj ki thakaan kal ki taakat banegi,\nBas apna target aankhon ke saamne rakho.
+MOTIVATIONAL|HI|डीके क़लम|जब इरादा कर लिया ऊँची उड़ान का,\nतो फिर फ़िज़ूल है कद देखना आसमान का।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Sabr aur lagan se pathar bhi pighal jaata hai,\nInsaan ki himmat ke aage kuch bhi namumkin nahi.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Don't stop when you're tired,\nStop only when you're proud of your work.
+MOTIVATIONAL|HI|महल ओरिजिनल|तूफ़ान भी रास्ता छोड़ देते हैं,\nजब इरादे चट्टानों जैसे मज़बूत होते हैं।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Akele chalne ki himmat rakho,\nKamyaabi milne par kaafila khud ban jaayega.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Fail hona galat nahi hai,\nKoshish chhod dena sabse badi haar hai.
+MOTIVATIONAL|HI|डीके क़लम|हार से डरो मत, हर हार तुम्हें,\nजीत का एक नया तरीक़ा सिखाती है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Jo waqt ki qadar karta hai,\nEk din waqt usi ko badshah bana deta hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Bahane sirf kamzori dikhate hain,\nKaam karne wale toh raasta dhoond hi lete hain.
+MOTIVATIONAL|HI|महल ओरिजिनल|मेहनत इतनी ख़ामोशी से करो,\nकि तुम्हारी सफलता शोर मचा दे।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Aaj koi dekh nahi raha tumhari struggle,\nPar jis din jeetoge, poori duniya dekhegi.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Discipline is the bridge between\nyour dream and your reality.
+MOTIVATIONAL|HI|डीके क़लम|सपनों को सच करने के लिए,\nबातों से नहीं रातों से लड़ना पड़ता है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Mushkilein sirf unhi ke raaste mein aati hain,\nJo unhein paar karne ka dum rakhte hain.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Khud ko roz kal se 1% behtar banao,\nSaal bhar mein log tumhein pehchaan nahi payenge.
+MOTIVATIONAL|HI|महल ओरिजिनल|ज़िन्दगी की असली उड़ान अभी बाक़ी है,\nअभी तो कई इम्तिहान बाक़ी हैं।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Jis kaam se aaj darr lag raha hai,\nWahi kaam kal tumhari sabse badi pehchaan banega.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Comfort zone se bahar nikal kar dekho,\nAsli kamyaabi wahin intezaar kar rahi hai.
+MOTIVATIONAL|HI|डीके क़लम|क़िस्मत सिर्फ़ मेहनत से बदलती है,\nबैठे रहने से तो वक़्त भी निकल जाता है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Apni tulna dusron se mat karo,\nHar phool ka khilne ka apna waqt hota hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Work hard in silence,\nLet your results do all the talking.
+MOTIVATIONAL|HI|महल ओरिजिनल|जो लोग ख़ुद पर काम करते हैं,\nएक दिन पूरी दुनिया उन्हें सलाम करती है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Shuruaat hamesha chhoti hoti hai,\nPar soch hamesha badi honi chahiye.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Chhoti chhoti jeet milkar ek bada itihaas banati hain,\nAaj apna pehla kadam uthao.
+MOTIVATIONAL|HI|डीके क़लम|उठो, जागो और तब तक मत रुको,\nजब तक अपना लक्ष्य हासिल न कर लो।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Kisi ke taane tumhari keemat tay nahi karte,\nTumhari mehnat tumhari asli pehchaan hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Zidd agar sachchi ho toh koi deewar nahi rok sakti,\nChahe raasta kitna bhi anjaan kyun na ho.
+MOTIVATIONAL|HI|महल ओरिजिनल|हौसला बुलंद रखो, क्योंकि,\nऊँची इमारतें मज़बूत नींव पर ही खड़ी होती हैं।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Aaj jo dard mehnat mein seh rahe ho,\nKal wahi tumhe garv se jeene dega.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Success doesn't come from what you do occasionally,\nIt comes from what you do consistently.
+MOTIVATIONAL|HI|डीके क़लम|वक़्त के साथ अपनी क़ीमत बढ़ाओ,\nना कि भीड़ का हिस्सा बन जाओ।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Jahan umeed khatam hoti hai,\nWahin se ek nayi shuruaat ki taakat jaagti hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Apne focus ko teer ki tarah tez rakho,\nBhatakna kamyaabi ka sabse bada dushman hai.
+MOTIVATIONAL|HI|महल ओरिजिनल|जितना कठिन संघर्ष होगा,\nजीत उतनी ही शानदार होगी।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Har negative soch ko apni urja mein badal do,\nAur unhein apne results se jawab do.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Log kya kahenge yeh soch kar ruk mat jaana,\nLog toh jeetne par bhi baat karte hain.
+MOTIVATIONAL|HI|डीके क़लम|जो अपने समय का सदुपयोग करता है,\nसफलता उसकी ग़ुलाम बन जाती है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Andhere se mat daro,\nTaare sirf andhere mein hi chamakte hain.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Believe in your hustle,\nEven when nobody else sees the vision.
+MOTIVATIONAL|HI|महल ओरिजिनल|कदम ऐसा रखो कि निशान बन जाए,\nकाम ऐसा करो कि पहचान बन जाए।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Patience + Hard Work + Faith =\nHar sapna ek din haqeeqat ban jaata hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Bina risk liye koi badi kahani nahi banti,\nHimmat karke aage badhna seekho.
+MOTIVATIONAL|HI|डीके क़लम|सफल लोग अलग काम नहीं करते,\nवो बस हर काम को अलग तरीक़े से करते हैं।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Apne aaj ko itna behtar bana lo,\nKi aane wala kal khud muskuraye.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Your future self is watching you right now,\nMake them proud of your choices today.
+MOTIVATIONAL|HI|महल ओरिजिनल|बुलंद हौसलों के सामने,\nबड़े से बड़े पहाड़ भी छोटे लग जाते हैं।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Thoda aur sabr, thodi aur koshish,\nManzil bilkul paas khadi hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Galti sudharna hi samajhdaari hai,\nJo galti se seekh jaaye woh kabhi nahi haarta.
+MOTIVATIONAL|HI|डीके क़लम|हर सुबह अपने आप से एक वादा करो,\nआज कल से बेहतर बनना है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Zindagi mein koi shortcut nahi hota,\nPar sacchi lagan har raasta chhota kar deti hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Don't wait for the perfect moment,\nTake this moment and make it powerful.
+MOTIVATIONAL|HI|महल ओरिजिनल|जुनून इतना गहरा रखो,\nकि नामुमकिन भी मुमकिन लगने लगे।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Kamzor log halat ke aage jhuk jaate hain,\nMajboot log halat ko badal dete hain.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Har tajurba ek keemti sabak hai,\nAaj jo toot raha hai, kal wahi nikhar kar aayega.
+MOTIVATIONAL|HI|डीके क़लम|कोशिश करने वालों की कभी हार नहीं होती,\nबस धैर्य बनाए रखना ज़रूरी है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Apni energy sahi jagah lagao,\nFaaltu logon se behas karke apna waqt mat gawao.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Rise above the doubts, stay focused on your crown,\nYour time is coming.
+MOTIVATIONAL|HI|महल ओरिजिनल|सपने बड़े होंगे तो मेहनत भी बड़ी होगी,\nऔर जीत भी लाजवाब होगी।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Kisi ka sahara mat dhoondo,\nKhud apni sabse badi taakat bano.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Ek chhota sa iraada bhi duniya badal sakta hai,\nBas uss par poora yakeen hona chahiye.
+MOTIVATIONAL|HI|डीके क़लम|दुनिया तुम्हें तभी जानेगी,\nजब तुम ख़ुद को साबित करके दिखाओगे।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Aalas aaj ka sukoon deta hai par kal ki barbadi,\nMehnat aaj ki takleef hai par kal ki shaan.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Fall seven times, stand up eight —\nYehi asli winner ki nishani hai.
+MOTIVATIONAL|HI|महल ओरिजिनल|अपने लक्ष्यों पर ध्यान दो,\nरास्ते की रुकावटें ख़ुद दूर हो जाएँगी।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Sapno ko poora karne ka koi sahi waqt nahi hota,\nShuru karne ka sabse sahi waqt 'Aaj' hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Jab irada mazboot ho toh kismat bhi saath deti hai,\nIsliye haar kabhi mat mano.
+MOTIVATIONAL|HI|डीके क़लम|असली जीत वो है जब तुम,\nअपनी ही पुरानी सीमाओं को तोड़ दो।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Naye raste par chalne se mat daro,\nHar bada badlaav ek naye kadam se shuru hota hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Stay hungry, stay humble, keep building your legacy.\n#Motivational
+MOTIVATIONAL|HI|महल ओरिजिनल|मुस्कान के साथ हर चुनौती का सामना करो,\nआधी जीत तो वहीं हो जाती है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Jo khud se jeet jaaye,\nUse duniya ki koi taakat nahi hara sakti.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Apne dimaag mein sirf jeet ki tasveer rakho,\nDarr ko wahin chhod do jahan woh paida hua tha.
+MOTIVATIONAL|HI|डीके क़लम|तुम्हारे अंदर वो आग है,\nजो अँधेरे को भी रोशनी में बदल सकती है।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Har mushkil ke peeche ek bada avsar chhupa hota hai,\nBas nazariya positive rakhna seekho.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Be proud of how far you've come,\nAnd have faith in how far you can go.
+MOTIVATIONAL|HI|महल ओरिजिनल|जो रुक गया वो पीछे रह गया,\nजो चलता रहा वही सिकंदर बन गया।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Kaamyaabi ka maza tabhi aata hai,\nJab use apni mehnat se haasil kiya jaaye.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Aaj ki koshish ko itna mazboot banao,\nKi kal tumhein kismat ka shukriya na kehna pade.
+MOTIVATIONAL|HI|डीके क़लम|धैर्य, परिश्रम और विश्वास —\nयही सफलता के तीन सबसे बड़े मंत्र हैं।
+MOTIVATIONAL|HINGLISH|Mahal Originals|Har chhote sapne ko izzat do,\nWahi ek din bada empire ban jaata hai.
+MOTIVATIONAL|HINGLISH|Dk Kalam|Never give up on a dream just because of the time it takes,\nThe time will pass anyway.

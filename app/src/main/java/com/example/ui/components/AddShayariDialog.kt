@@ -53,6 +53,7 @@ fun AddShayariDialog(
         ShayariCategory.BROKEN_HEART,
         ShayariCategory.ROYAL,
         ShayariCategory.ATTITUDE,
+        ShayariCategory.MOTIVATIONAL,
         ShayariCategory.SAD,
         ShayariCategory.LOVE,
         ShayariCategory.INSTA_ROYAL,

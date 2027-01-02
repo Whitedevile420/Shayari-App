@@ -73,8 +73,10 @@ import com.example.ui.theme.WarmIvory
 
 private val popularGlobalKeywords = listOf(
     "Broken Heart",
+    "Motivational",
     "Royal",
     "Attitude",
+    "Success",
     "Dard",
     "Bewafa",
     "Khamoshi",

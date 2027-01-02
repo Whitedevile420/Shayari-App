@@ -6,6 +6,7 @@ import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.BrokenImage
 import androidx.compose.material.icons.rounded.CameraAlt
 import androidx.compose.material.icons.rounded.Diamond
+import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.FormatQuote
 import androidx.compose.material.icons.rounded.HeartBroken
@@ -130,6 +131,16 @@ enum class ShayariCategory(
         secondaryColor = Color(0xFF142E28),
         icon = Icons.Rounded.SelfImprovement,
         backdropRes = R.drawable.img_bg_night_moon
+    ),
+    MOTIVATIONAL(
+        id = "MOTIVATIONAL",
+        title = "Motivational",
+        hindiLabel = "मोटिवेशनल • हौसला",
+        subtitle = "Success, hustle & rising strong",
+        accentColor = Color(0xFFF0A840),
+        secondaryColor = Color(0xFF36250F),
+        icon = Icons.Rounded.EmojiEvents,
+        backdropRes = R.drawable.img_bg_royal_attitude
     ),
     TWO_LINE(
         id = "TWO_LINE",

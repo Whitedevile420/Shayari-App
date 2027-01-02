@@ -368,6 +368,7 @@ fun HomeScreen(
                         ShayariCategory.BROKEN_HEART.id to "Dard",
                         ShayariCategory.ROYAL.id to "Royal",
                         ShayariCategory.ATTITUDE.id to "Attitude",
+                        ShayariCategory.MOTIVATIONAL.id to "Motivational",
                         ShayariCategory.SAD.id to "Sad",
                         ShayariCategory.LOVE.id to "Ishq"
                     )
@@ -587,7 +588,7 @@ fun HomeScreen(
             item {
                 OrnamentalSectionHeader(
                     title = "Shayari Ka Bhandar",
-                    subtitle = "11 royal categories • 100% offline reading"
+                    subtitle = "12 royal categories • 100% offline reading"
                 )
             }
 

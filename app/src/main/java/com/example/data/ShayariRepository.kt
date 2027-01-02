@@ -115,6 +115,6 @@ class ShayariRepository(
 
     companion object {
         private const val EXTRA_ASSET_FILE = "shayari_extra.txt"
-        private const val TARGET_TOTAL_SEEDED = 1000
+        private const val TARGET_TOTAL_SEEDED = 1100
     }
 }
